@@ -235,23 +235,23 @@
 00274	0188	SM_sdcard.cpp         	Card has 0 sectors
 00274	0188	taskClock.ino         	Begin GNSS
 00275	0189	configSetup.cpp       	Checking file 
-00276	0190	Threads.ino           	LOG overflow on DLHR header
 00276	0190	taskClock.ino         	GNSS: Unable to Begin
 00277	0191	SM_clockSync.cpp      	Have 0 gpsTimes, 0 rtcTimes
 00277	0191	SM_ublox.cpp          	Begin UBLOX
+00277	0191	Threads.ino           	LOG overflow on DLHR header
 00277	0191	taskClock.ino         	Something wrong with GNSS module!!
 00300	0192	SFFS.cpp              	SFFS: Can not read or write FRAM.
 00300	0192	configSetup.cpp       	Using directory 
-00301	0193	Threads.ino           	LOG overflow on BMP header
+00302	0194	Threads.ino           	LOG overflow on BMP header
 00303	0195	SM_sdcard.cpp         	erase failed for blocks 0 to 0
 00303	0195	configSetup.cpp       	Unable to open SD JSON config file  for write
 00303	0195	taskSample.ino        	Unknown format!
-00304	0196	Threads.ino           	LOG overflow on ACC header
+00305	0197	Threads.ino           	LOG overflow on ACC header
 00305	0197	taskSample.ino        	Sample Overrun!(0) mx 0 @ 0(RTCsampleCount)
 00307	0199	SM_clockSync.cpp      	gpsOffset: gpstime: 0, rtctime: 0, offset: 0
-00307	0199	Threads.ino           	Wrote headers
 00307	0199	taskClock.ino         	Clock Setup Complete
 00310	0200	SM_ublox.cpp          	Set ublx mode
+00310	0200	Threads.ino           	Wrote headers
 00311	0201	configSetup.cpp       	Writing template config.jsn
 00312	0202	SM_clockSync.cpp      	gpsOffset: gps sec from start 0 (gps*1024: 0)
 00313	0203	configSetup.cpp       	Unable to open SD JSON config file  for write
@@ -273,9 +273,9 @@
 00337	0223	Sensors.ino           	Bat Voltage: 0 counts
 00337	0223	taskClock.ino         	Timeout: No PPS!
 00340	0224	SM_ublox.cpp          	Recovered PPS for in 0 sec
-00341	0225	Threads.ino           	Voltage(0.00) < gnss.minVoltage (0.00)
+00342	0226	Threads.ino           	Voltage(0.00) < gnss.minVoltage (0.00)
 00344	0228	SM_miniseed_steim.cpp 	Steim Purge started
-00346	0230	Threads.ino           	Voltage (0.00) < battery cutoff (0.00)
+00347	0231	Threads.ino           	Voltage (0.00) < battery cutoff (0.00)
 00347	0231	taskClock.ino         	reportSlew
 00351	0233	SFFS.cpp              	SFFS: Volume '
 00352	0234	SFFS.cpp              	
@@ -311,7 +311,7 @@
 00410	0264	SM_config.cpp         	>>DS3231 has preserved time
 00411	0265	SM_clockSync.cpp      	MC0
 00411	0265	taskClock.ino         	Suspended recording
-00412	0266	Threads.ino           	Low Power in 0 seconds
+00413	0267	Threads.ino           	Low Power in 0 seconds
 00416	0270	SM_sdcard.cpp         	Checking directory 
 00417	0271	SM_config.cpp         	>>Boot number 0 of 0
 00420	0272	SFFS.cpp              	SFFS: fileOpen = 
@@ -324,12 +324,12 @@
 00426	0278	taskClock.ino         	Suspended sampling
 00427	0279	Sensors.ino           	IN219 bus hung
 00430	0280	SM_ublox.cpp          	Configuration for GNSS failed!  Retry
-00430	0280	Threads.ino           	Thread SOH started
+00431	0281	Threads.ino           	Thread SOH started
 00432	0282	taskClock.ino         	Unsuspend sampling
 00433	0283	SM_sdcard.cpp         	Unable to sd.begin
 00434	0284	SM_miniseed_lib.cpp   	Dumped: 
-00434	0284	Threads.ino           	Thread SOH main loop
 00435	0285	SM_ublox.cpp          	GNSS initial configuration failed!!
+00435	0285	Threads.ino           	Thread SOH main loop
 00436	0286	Sensors.ino           	IN219 bus hung
 00440	0288	Mini_Logger5.4.ino    	
 00440	0288	SM_sdcard.cpp         	SD card file:  unable to open for write

@@ -26,12 +26,12 @@
 00225	0149	taskClock.ino         	Unable to get a jamset lock!
 00242	0162	SM_sdcard.cpp         	sd.begin() fails!
 00261	0177	SM_sdcard.cpp         	Card Format Failed!
-00276	0190	Threads.ino           	LOG overflow on DLHR header
+00277	0191	Threads.ino           	LOG overflow on DLHR header
 00277	0191	taskClock.ino         	Something wrong with GNSS module!!
-00301	0193	Threads.ino           	LOG overflow on BMP header
+00302	0194	Threads.ino           	LOG overflow on BMP header
 00303	0195	SM_sdcard.cpp         	erase failed for blocks 0 to 0
 00303	0195	taskSample.ino        	Unknown format!
-00304	0196	Threads.ino           	LOG overflow on ACC header
+00305	0197	Threads.ino           	LOG overflow on ACC header
 00305	0197	taskSample.ino        	Sample Overrun!(0) mx 0 @ 0(RTCsampleCount)
 00427	0279	Sensors.ino           	IN219 bus hung
 00433	0283	SM_sdcard.cpp         	Unable to sd.begin
