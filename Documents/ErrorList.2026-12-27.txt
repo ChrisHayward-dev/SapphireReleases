@@ -1,0 +1,75 @@
+00012	0010	SM_config.cpp         	
+00023	0019	taskSample.ino        	Channel  (slot 0) needs test signals: NO_TESTSIGS=0 or edit config
+00034	0028	taskMonitor.ino       	Diag task blocked
+00061	0049	taskSample.ino        	No Data Requested - check config.jsn file
+00074	0060	SM_miniseed2.ino      	SD Init failed with 0x0000 0
+00075	0061	Sensors.ino           	Replace DLHR differential pressure chip and notify SMU!
+00100	0064	SM_miniseed2.ino      	Can't find valid FAT partition.
+00111	0073	SM_miniseed2.ino      	Unable to open file!
+00114	0076	taskSample.ino        	Unknown or unapplicable output format requested!
+00152	0106	taskSample.ino        	RTC Timeout!: 0 ticks
+00177	0127	SapphireMiniLogger.ino	*** HARDFAULT in the previous run ***
+00215	0141	SM_config.cpp         	NULL ClockCal destination
+00221	0145	taskSample.ino        	Overrun 0
+00227	0151	SM_sdcard.cpp         	readInfo failed
+00233	0155	SM_sdcard.cpp         	readCID failed
+00240	0160	Sensors.ino           	ADS1115 Not detected!
+00240	0160	configSetup.cpp       	clockCalLoad succeeded with NULL ClockCal pointer
+00250	0168	SM_sdcard.cpp         	
+00255	0173	SM_sdcard.cpp         	DEBUG: Low Power Mode
+00270	0184	SM_usbdrive.cpp       	Can't init SD card!
+00310	0200	SM_sdcard.cpp         	Can't init the SD Card!!
+00334	0220	taskSample.ino        	
+00335	0221	SM_sdcard.cpp         	sd.begin() fails!
+00340	0224	configSetup.cpp       	No FRAM found!!
+00344	0228	SapphireMiniLogger.ino	Too many watchdog reboots!
+00350	0232	SapphireMiniLogger.ino	Watchdog Alert!
+00354	0236	SM_sdcard.cpp         	Card Format Failed!
+00355	0237	configSetup.cpp       	FRAM non zero 0 at address 0
+00377	0255	SM_sdcard.cpp         	erase failed for blocks 0 to 0
+00435	0285	taskClock.ino         	RTC failed to interrupt! Can't get a jamset lock!
+00451	0297	Threads.ino           	LOG overflow on DLHR header
+00455	0301	Threads.ino           	LOG overflow on BMP header
+00460	0304	Threads.ino           	LOG overflow on ACC header
+00502	0322	configSetup.cpp       	Inconsistent patch level in SM_config defaults!!!
+00557	0367	taskSample.ino        	Unknown format!
+00616	0398	Sensors.ino           	DLHR Not detected!
+00633	0411	Sensors.ino           	Unknown Sample Rate
+00663	0435	Sensors.ino           	I2C LOCKUP!
+00666	0438	Sensors.ino           	DLHR no response; temp stabilization may be needed
+00707	0455	Sensors.ino           	DLHR sensor ROM corrupted!  Chip must be replaced!!!
+00713	0459	taskClock.ino         	Cycled needs GNSS period>0
+00717	0463	taskClock.ino         	surveyCycle>0 needs surveyWindow_min>0
+00721	0465	SM_sdcard.cpp         	Can't sd.begin
+00726	0470	SM_sdcard.cpp         	SD card file:  unable to open for write
+00727	0471	taskClock.ino         	Something wrong with GNSS module!!
+00740	0480	SM_sdcard.cpp         	Can't sd.begin
+00746	0486	SM_sdcard.cpp         	Can't remote file!! SD card format problem?
+00753	0491	SM_sdcard.cpp         	SD card file:  unable to open for write
+01001	0513	SM_sdcard.cpp         	Can't sd.begin
+01004	0516	Sensors.ino           	DLHR returns PROM checksum error:  Must be replaced!!
+01011	0521	SM_sdcard.cpp         	SD card file:  unable to open for read
+01057	0559	configSetup.cpp       	Too many reboots: clockCal overlay changed between parse and apply
+01072	0570	Sensors.ino           	BMP decimation rate must be less than or equal to BMP_T rate
+01124	0596	Sensors.ino           	Unknown Sample Rate
+01127	0599	Sensors.ino           	Error accessing BMP sensor at 0x00
+01147	0615	taskSample.ino        	I2C LOCKUP!
+01220	0656	taskSample.ino        	loopCount reboot!
+01227	0663	taskSample.ino        	Call with nsamples==0
+01233	0667	taskSample.ino        	Missed 0 samples
+01240	0672	taskSample.ino        	Missed 0 samples
+01252	0682	configSetup.cpp       	Can't apply clockCal
+01253	0683	configSetup.cpp       	Can't save clockCal
+01261	0689	SapphireMiniLogger.ino	Can't reset I2C bus!!
+01305	0709	taskSample.ino        	Sample Overrun! 0 @ 0(RTCsampleCount)
+01317	0719	SapphireMiniLogger.ino	Something wrong with GNSS module!!
+01351	0745	SM_ublox.cpp          	Restart Message!
+01433	0795	Threads.ino           	LOG overflow on rtcbias record
+01531	0857	SapphireMiniLogger.ino	Failed to create SPI bus mutex
+01533	0859	Sensors.ino           	Program Error!
+01557	0879	Sensors.ino           	Unknown Sample Rate
+01561	0881	Sensors.ino           	Error accessing LIS2DH12
+01647	0935	Sensors.ino           	No acceleromter found
+01664	0948	Sensors.ino           	Unknown accelerometer
+01726	0982	Sensors.ino           	
+01742	0994	Sensors.ino           	Unknown accelerometer: 0x0

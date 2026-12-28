@@ -1,0 +1,817 @@
+00004	0004	taskSample.ino        	
+00006	0006	SM_clockSync_capture.cpp	
+00010	0008	SM_clockSync_capture.cpp	
+00010	0008	SM_ublox.cpp          	
+00012	0010	SM_config.cpp         	
+00012	0010	SM_fram.cpp           	
+00012	0010	SM_ublox.cpp          	
+00013	0011	SM_fram.cpp           	
+00013	0011	SM_miniseed_steim.cpp 	Begin Steim
+00014	0012	SM_fram.cpp           	
+00014	0012	SM_ublox.cpp          	
+00021	0017	genericdevice_uartregtest.ino	
+00022	0018	genericdevice_uartregtest.ino	
+00022	0018	taskClock.ino         	
+00023	0019	SM_config.cpp         	
+00023	0019	genericdevice_uartregtest.ino	
+00023	0019	taskRecord.ino        	
+00023	0019	taskSample.ino        	Channel  (slot 0) needs test signals: NO_TESTSIGS=0 or edit config
+00024	0020	SM_fram.cpp           	Creating SPI mutex
+00024	0020	SM_sdcard.cpp         	
+00025	0021	SM_clockSync_capture.cpp	stopTimer: stop synchronous capture, timerRunning=0
+00025	0021	SM_miniseed_steim.cpp 	Allocated memory for Steim1 Frames
+00026	0022	SM_sdcard.cpp         	
+00027	0023	SM_clockSync.cpp      	DS3231 aging register at start: 0
+00027	0023	SM_clockSync_capture.cpp	stopTimer: timer is not running
+00027	0023	Sensors.ino           	
+00030	0024	SM_config.cpp         	Memory Free: 0
+00031	0025	SM_miniseed2.ino      	
+00033	0027	genericdevice_uartregtest.ino	
+00034	0028	genericdevice_uartregtest.ino	
+00034	0028	taskMonitor.ino       	Diag task blocked
+00035	0029	SM_fram.cpp           	 Locking SPI bus
+00035	0029	genericdevice_uartregtest.ino	
+00037	0031	SM_sdcard.cpp         	
+00040	0032	taskClock.ino         	
+00043	0035	taskSample.ino        	Channel : sampleRate 0 does not divide 0, using 0 Hz
+00047	0039	taskClockAgeRate.ino  	AGERATE: begin correction permanentAging=0 threshold=0 stable=0 minObs=0
+00050	0040	SM_fram.cpp           	 Unlocking SPI bus
+00054	0044	taskClockAgeRate.ino  	AGERATE: GNSS unavailable before phase correction
+00056	0046	genericdevice_uartregtest.ino	Read timeout!
+00060	0048	taskSample.ino        	useSensor 0x0
+00061	0049	taskSample.ino        	No Data Requested - check config.jsn file
+00062	0050	SM_miniseed_steim.cpp 	Clear Steim
+00062	0050	genericdevice_uartregtest.ino	Reading: 
+00062	0050	taskClockTracking.ino 	Tracking: phase jamset held off (minimum interval) phase=0 ns
+00063	0051	taskRecord.ino        	Swapping miniseed files at 0
+00064	0052	taskRecord.ino        	  next file swap at 0
+00065	0053	genericdevice_uartregtest.ino	
+00066	0054	SM_miniseed2.ino      	sdSetup
+00067	0055	SM_miniseed_steim.cpp 	return
+00067	0055	genericdevice_uartregtest.ino	
+00067	0055	taskClockAgeRate.ino  	AGERATE: GNSS lost before correction arrival
+00071	0057	Sensors.ino           	Setup
+00073	0059	SM_miniseed2.ino      	SD init fail!
+00073	0059	configSetup.cpp       	>>Boot number 0 of 0 (consecutive boots after runs shorter than 0 s)
+00074	0060	SM_miniseed2.ino      	SD Init failed with 0x0000 0
+00074	0060	Sensors.ino           	DLHR setup failed!!
+00075	0061	Sensors.ino           	Replace DLHR differential pressure chip and notify SMU!
+00076	0062	SM_miniseed2.ino      	Card Initialized
+00076	0062	genericdevice_uartregtest.ino	Writing: 
+00077	0063	SM_fram.cpp           	FRAM: initialization failed
+00077	0063	SM_miniseed_steim.cpp 	Forward Constant: (0):0
+00077	0063	Threads.ino           	
+00077	0063	taskClockTracking.ino 	Tracking: phase window restart () phase=0 ns decay=0 dMin=0
+00100	0064	SM_miniseed2.ino      	Can't find valid FAT partition.
+00100	0064	genericdevice_uartregtest.ino	
+00102	0066	genericdevice_uartregtest.ino	
+00104	0068	Sensors.ino           	Reset I2C clock to 400 KHz
+00104	0068	taskClockAgeRate.ino  	AGERATE: GNSS lost during phase correction
+00105	0069	SM_fram.cpp           	FRAM: size detection failed
+00107	0071	SM_miniseed2.ino      	File is OPEN!!
+00110	0072	Sensors.ino           	Setup Complete
+00111	0073	SM_clockSync_tracking.cpp	trackingStart: base aging 0 seedRate=0 haveSeed=0
+00111	0073	SM_miniseed2.ino      	Unable to open file!
+00112	0074	SM_fram.cpp           	FRAM size: 0 bytes
+00114	0076	taskSample.ino        	Unknown or unapplicable output format requested!
+00115	0077	taskRecord.ino        	SPI timeout dumping channel 0
+00116	0078	SM_clockSync.cpp      	JAMSET: no GNSS PPS edge before the PVT check, jamset abandoned
+00116	0078	taskSample.ino        	Channel  location 0
+00120	0080	SM_clockSync_tracking.cpp	tracking state=0 capture=0
+00122	0082	taskSample.ino        	Declaring location  for channel 
+00123	0083	SM_clockSync_tracking.cpp	trackingRun: fixes=0 power=0 quality=0
+00124	0084	SM_miniseed2.ino      	demo_miniseed2
+00125	0085	SM_miniseed2.ino      	Starting Setup
+00125	0085	taskClockCycled.ino   	Frequency survey: complete cycles=0
+00125	0085	taskSample.ino        	Initialized mseed  channel at 0 Hz with buffer of 0 ms
+00126	0086	taskClockCycled.ino   	Cycled: failed to restore aging at survey end
+00127	0087	SM_clockSync.cpp      	JAMSET: no fresh PVT after the PPS (last 0), jamset abandoned
+00127	0087	SM_miniseed2.ino      	RTC setup
+00131	0089	taskClockAgeRate.ino  	AGERATE: correction obs=0 phase=0 stable=0 done=0 obsGate=0 phaseGate=0 T=0 cC
+00131	0089	taskSample.ino        	At sample start, min heap: 0 bytes
+00132	0090	SM_miniseed2.ino      	miniseed begin
+00132	0090	Sensors.ino           	Chip Variant: 00000000
+00133	0091	SM_miniseed2.ino      	Set Time to  
+00134	0092	SM_miniseed2.ino      	Unix Time is: 0
+00134	0092	genericdevice_uartregtest.ino	Echo mismatch
+00136	0094	taskRecord.ino        	SPI timeout dumping SOH records
+00140	0096	SM_sdcard.cpp         	Can't sd.begin
+00141	0097	SM_clockSync.cpp      	Preset CPU RTC time
+00141	0097	taskClockCycled.ino   	Cycled: RTC wake period=0 unix=0 rtc=0
+00142	0098	taskClockAgeRate.ino  	AGERATE: failed to restore aging=0 after correction
+00142	0098	taskClockCycled.ino   	Cycled: sequence 0
+00144	0100	SM_miniseed2.ino      	Setup complete!!
+00144	0100	SM_sdcard.cpp         	Removing old  file
+00146	0102	SM_fram.cpp           	FRAM: unsupported product ID 0x0000
+00146	0102	SM_sdcard.cpp         	Can't remove 
+00146	0102	Sensors.ino           	Chip Serial Number: 00000000000000000000000000000000\n
+00147	0103	SM_clockSync_tracking.cpp	tracking: run
+00147	0103	genericdevice_uartregtest.ino	Invalid sync byte
+00147	0103	taskClockCycled.ino   	Cycled: done t=0 rsn= ph=0 obs=0 st=0 off=0 nxt=0 age=0 tgtQ8=0
+00150	0104	taskClockAgeRate.ino  	AGERATE: phase good enough aging=0 phase=0 obs=0 stable=0
+00152	0106	SM_clockSync.cpp      	Wait for GNSS PPS!!
+00152	0106	taskSample.ino        	RTC Timeout!: 0 ticks
+00154	0108	genericdevice_uartregtest.ino	Invalid reply address
+00155	0109	SM_sdcard.cpp         	Can't open  for write
+00160	0112	SM_clockSync.cpp      	JAMSET: no GNSS PPS edge, jamset abandoned
+00161	0113	SM_miniseed2.ino      	At High water!
+00161	0113	genericdevice_uartregtest.ino	Register mismatch
+00162	0114	SM_clockSync_capture.cpp	stopTimer complete
+00163	0115	SM_miniseed2.ino      	Dumped records!
+00163	0115	Sensors.ino           	Processor: 0x0\n
+00164	0116	SM_fram.cpp           	FRAM: not initialized
+00164	0116	Sensors.ino           	Family: 0x0\n
+00165	0117	Sensors.ino           	Series: 0x0\n
+00167	0119	genericdevice_uartregtest.ino	CRC mismatch
+00167	0119	taskClockAgeRate.ino  	AGERATE: phase correction failed aging=0 phase=0 obs=0 stable=0
+00170	0120	taskRecord.ino        	SD fault (): data held in RAM, retrying
+00171	0121	SM_clockSync_capture.cpp	startTimer
+00172	0122	SM_sdcard.cpp         	Begin sdcard
+00173	0123	taskClockTracking.ino 	Tracking: age_ref window rejected, spread 0 counts
+00174	0124	Sensors.ino           	Init uProcessor Temperature Sensor
+00176	0126	Sensors.ino           	uProcessor Temperature: 0.000C
+00176	0126	taskRecord.ino        	SD recovered after 0 failed opens
+00177	0127	SapphireMiniLogger.ino	*** HARDFAULT in the previous run ***
+00200	0128	SM_clockSync_capture.cpp	startTimer: already running
+00202	0130	SM_sdcard.cpp         	Awaiting SD card insert...
+00203	0131	SM_fram.cpp           	SPI mutex timeout during FRAM read
+00212	0138	SM_clockSync_cycle.cpp	HOCYC1: n=0 dur_s=0 dep_ns=0 arr_ns=0 obs_ppb=0
+00212	0138	SM_sdcard.cpp         	Requested Reformat of SD Card!
+00213	0139	SM_config.cpp         	ClockCal: applying to clockSync
+00213	0139	SM_miniseed_lib.cpp   	Begining allocation
+00215	0141	SM_config.cpp         	NULL ClockCal destination
+00216	0142	SM_clockSync_cycle.cpp	HOCYC2: n=0 gnssOn_s=0 Tmean_C=0.00 Tmin_C=0.00 Tmax_C=0.00 Tsd_C=0.000
+00216	0142	taskClockTracking.ino 	Tracking: start
+00216	0142	taskRecord.ino        	SPI timeout closing the data file: close retried
+00220	0144	taskSample.ino        	missed 0 sample
+00221	0145	SM_clockSync_calibration.cpp	ClockCal preserving active table; FRAM reload aborted
+00221	0145	taskSample.ino        	Overrun 0
+00225	0149	SM_fram.cpp           	SPI mutex timeout during FRAM write
+00226	0150	Threads.ino           	Startup
+00226	0150	taskClock.ino         	Waiting for stable PPS: 0 sec
+00226	0150	taskClockTracking.ino 	Tracking: power up
+00227	0151	SM_miniseed_steim.cpp 	Steim Purge!
+00227	0151	SM_sdcard.cpp         	readInfo failed
+00230	0152	genericdevice_uartregtest.ino	Write echo mismatch
+00230	0152	taskClockCycled.ino   	Cycled: OFF wait dt=0 s rtcWakeIn=0 s
+00231	0153	SM_clockSync_calibration.cpp	ClockCal FRAM read failed for slot A
+00232	0154	SM_miniseed_lib.cpp   	Attempted to allocate 0 samples of 0 bytes
+00233	0155	SM_sdcard.cpp         	readCID failed
+00233	0155	configSetup.cpp       	No valid FRAM clockCal block
+00234	0156	taskClock.ino         	No PPS detected!!
+00236	0158	SM_clockSync_calibration.cpp	ClockCal FRAM read failed for slot B
+00236	0158	taskClock.ino         	Got PPS!
+00240	0160	Sensors.ino           	ADS1115 Not detected!
+00240	0160	configSetup.cpp       	clockCalLoad succeeded with NULL ClockCal pointer
+00240	0160	taskSample.ino        	Expected 0 count, got 0
+00241	0161	taskClockCycled.ino   	Cycled: GNSS window skipped, battery below gnss.minVoltage
+00242	0162	SM_clockSync.cpp      	JAMSET: no GNSS PPS rising edge at the expected time (), jamset abandoned
+00242	0162	SM_sdcard.cpp         	Card capacity 0G
+00243	0163	taskClockTracking.ino 	Tracking: wait lock
+00244	0164	Threads.ino           	Max 4 output channels
+00245	0165	SM_config.cpp         	ClockCal: clearing FRAM
+00245	0165	taskClockTracking.ino 	Tracking: GNSS power lost while waiting for lock
+00246	0166	SM_miniseed_lib.cpp   	High water mark for  @ 0 SPS is 0 samples
+00246	0166	taskClockCycled.ino   	Cycled: wake for GNSS cycle
+00247	0167	taskClockCycled.ino   	Cycled: failed to restore aging before wake
+00250	0168	SM_clockSync_calibration.cpp	ClockCal legacy version/sig; need empty current record
+00250	0168	SM_sdcard.cpp         	
+00251	0169	SM_clockSync_calibration.cpp	ClockCal no valid FRAM record; defaults active
+00252	0170	SM_config.cpp         	ClockCal: saving FRAM
+00253	0171	configSetup.cpp       	Reading JSON config file from FRAM
+00253	0171	taskClockTracking.ino 	Tracking: failed to get GNSS lock
+00254	0172	SM_clockSync_calibration.cpp	ClockCal recovered valid record from FRAM slot B
+00254	0172	SM_miniseed_lib.cpp   	Allocated sampleQ for 
+00255	0173	SM_sdcard.cpp         	DEBUG: Low Power Mode
+00255	0173	taskRecord.ino        	SD card failed (0 opens): stopping
+00257	0175	taskClockCycled.ino   	Cycled: power on
+00260	0176	taskClock.ino         	getLock
+00261	0177	SM_sdcard.cpp         	SD 0 free clusters
+00261	0177	configSetup.cpp       	===>FRAM config<===
+00262	0178	SM_clockSync_calibration.cpp	ClockCal loaded
+00262	0178	SM_sdcard.cpp         	Settting dateTime callback
+00263	0179	taskClockCycled.ino   	Cycled: GNSS on, entering wait-lock
+00265	0181	SM_clockSync_calibration.cpp	AGE_XFER: source= value=0", stored ? "STORED" : "DEFAULT
+00265	0181	configSetup.cpp       	Can't get FRAM JSON config file
+00265	0181	taskClockTracking.ino 	Tracking: jamset
+00270	0184	SM_usbdrive.cpp       	Can't init SD card!
+00270	0184	taskClockTracking.ino 	Tracking: GNSS power lost before jamset
+00271	0185	Threads.ino           	Memory Free: 0
+00272	0186	Threads.ino           	Starting RTOS Scheduler
+00273	0187	SM_sdcard.cpp         	Power cycle SD card
+00276	0190	taskClock.ino         	Got PPS!
+00277	0191	SM_clockSync.cpp      	RTC reset on the GNSS PPS (k trim)
+00277	0191	configSetup.cpp       	Reading JSON config file: from sd card
+00300	0192	SM_clockSync.cpp      	JAMSET_LAT: PPS edge to RTC reset done 0 ns (-1 = capture timer off), waited 0 ticks before the edge
+00301	0193	SM_clockSync_capture.cpp	INTENSET=00000000 INTFLAG=00000000
+00301	0193	SM_miniseed_lib.cpp   	Unix Time is: 0
+00301	0193	configSetup.cpp       	JSON sdfile ok
+00301	0193	taskClockTracking.ino 	Tracking: jamset failed
+00302	0194	SM_clockSync_capture.cpp	startTimer complete
+00305	0197	configSetup.cpp       	JSON sdfile has formatting error
+00306	0198	SM_clockSync_capture.cpp	setupInputs synchronous
+00306	0198	taskRecord.ino        	Open next file(a000007d8): 0 ms
+00310	0200	SM_miniseed_lib.cpp   	initHeader for /
+00310	0200	SM_sdcard.cpp         	Can't init the SD Card!!
+00313	0203	SM_sdcard.cpp         	SDCard Init OK!
+00315	0205	configSetup.cpp       	===>Loaded SDcard config<===
+00315	0205	taskClockTracking.ino 	Tracking: DS3231 re-sync
+00317	0207	SM_clockSync.cpp      	CPU RTC Time set 0 @ 0
+00317	0207	SM_sdcard.cpp         	SD init failed
+00317	0207	SM_ublox.cpp          	Begin UBLOX
+00317	0207	taskClockCycled.ino   	Cycled: WAIT_LOCK progress dt=0 s gnssPower=0 highPower=0
+00320	0208	SM_sdcard.cpp         	Do not reformat the card
+00320	0208	configSetup.cpp       	<===========================>
+00321	0209	SM_sdcard.cpp         	 Likely a hardware/firmware problem
+00322	0210	SM_sdcard.cpp         	Error Code: 0000
+00323	0211	SM_sdcard.cpp         	Error Data: 0
+00323	0211	taskClock.ino         	Suspended sampling
+00324	0212	configSetup.cpp       	Can't find SD JSON config file 
+00326	0214	SM_config.cpp         	SD size: 0G, FRAM size: 0K
+00326	0214	SM_sdcard.cpp         	Can't find a valid FAT16/FAT32 partition!\n
+00327	0215	SM_config.cpp         	Memory Free: 0
+00327	0215	taskClock.ino         	Unsuspend sampling
+00330	0216	SM_sdcard.cpp         	Will format card anyway!
+00331	0217	SM_ublox.cpp          	Set ublx mode
+00332	0218	taskClockTracking.ino 	Tracking: precheck
+00334	0220	SM_clockSync_cycle.cpp	CYC_RATE: obs=0 dAge=0 ageRate=0 corr=0 n=0
+00334	0220	taskSample.ino        	
+00335	0221	SM_sdcard.cpp         	sd.begin() fails!
+00336	0222	SM_ublox.cpp          	GNSS reset
+00336	0222	configSetup.cpp       	Found FRAM
+00340	0224	configSetup.cpp       	No FRAM found!!
+00341	0225	Threads.ino           	Header Block
+00341	0225	taskClock.ino         	Starting fixupJamset
+00342	0226	SM_miniseed_steim.cpp 	Steim Purge started
+00342	0226	taskRecord.ino        	Files remaining before reboot: 0
+00344	0228	SapphireMiniLogger.ino	Too many watchdog reboots!
+00346	0230	SM_clockSync_calibration.cpp	AGE_XFER: mode= lowconf stored=0 replaced by calc=0
+00350	0232	SapphireMiniLogger.ino	Watchdog Alert!
+00351	0233	SM_clockSync.cpp      	RANGE_RESYNC: no fresh PPS pair
+00351	0233	taskClockTracking.ino 	Tracking: start servo
+00352	0234	SM_clockSync_cycle.cpp	CYC_OBS: invalid rtc=0 ph=0
+00354	0236	SM_miniseed_steim.cpp 	Steim 0 samples, constants: 0, 0
+00354	0236	SM_sdcard.cpp         	Card Format Failed!
+00355	0237	SM_clockSync_tracking.cpp	tracking: first ph=0 age=0 seed=0 haveSeed=0
+00355	0237	configSetup.cpp       	FRAM non zero 0 at address 0
+00355	0237	taskRecord.ino        	Low Voltage cutoff
+00356	0238	SM_clockSync_calibration.cpp	AGE_XFER: mode= calc=INVALID stored=0 use=DEFAULT status=CALC_FAILED
+00360	0240	taskClock.ino         	fixupJamset: SPI bus busy, SOH records left queued
+00361	0241	SM_miniseed_steim.cpp 	Can't write header for 
+00361	0241	configSetup.cpp       	FRAM set to zero!
+00361	0241	taskClockCycled.ino   	Cycled: initial jamset required
+00363	0243	SM_fram.cpp           	FRAM length=0 header crc=00000000, computed crc=00000000
+00364	0244	SM_config.cpp         	WARNING: stray ' ' between config objects skipped
+00364	0244	SM_ublox.cpp          	Recovered PPS for in 0 sec
+00365	0245	taskClockCycled.ino   	Cycled: lock good, skipping jamset
+00366	0246	SM_fram.cpp           	FRAM config CRC failure
+00367	0247	SM_fram.cpp           	FRAM read full block:
+00367	0247	configSetup.cpp       	Can't initialize FRAM
+00367	0247	taskClock.ino         	Sync aborted!
+00372	0250	SM_sdcard.cpp         	Card has 0 sectors
+00373	0251	SM_clockSync_calibration.cpp	AGE_XFER: mode= calc=0 status=SAVE_FAILED
+00373	0251	SM_miniseed_steim.cpp 	Can't write blockette 1001 for 
+00374	0252	configSetup.cpp       	FRAM Size 0
+00376	0254	SM_clockSync_calibration.cpp	AGE_XFER: mode= calc=0 use=0 status=
+00376	0254	SM_miniseed_steim.cpp 	block: 0X00000000 0X00000000 0X00000000 0X00000000 0B                               0
+00377	0255	SM_miniseed_lib.cpp   	updateHeader
+00377	0255	SM_miniseed_steim.cpp 	block: 0x00000000 0X00000000 0X00000000 0X00000000
+00377	0255	SM_sdcard.cpp         	erase failed for blocks 0 to 0
+00401	0257	SM_clockSync_cycle.cpp	CYC_SLIP: step=0 k=0 resid=0 offset=0 count=0 T=0.00
+00401	0257	SapphireMiniLogger.ino	Watchdog alert: 0x00 0x00
+00403	0259	taskClockTracking.ino 	Tracking: jamset required during servo
+00405	0261	SM_clockSync_calibration.cpp	AGE_XFER: mode= calc= stored=0 use=0 status=
+00405	0261	SM_clockSync_capture.cpp	setupTimer: synchronous EIC/EVSYS capture
+00405	0261	SM_miniseed_steim.cpp 	Write fail at sample 0 of 
+00406	0262	SM_clockSync_tracking.cpp	tracking: acq preload phase=0 rawRate=0 desiredRate=0 aging=0
+00406	0262	taskClock.ino         	Synchronizing Local DS3231
+00410	0264	taskClockTracking.ino 	Tracking: phase jamset required during servo
+00411	0265	SM_sdcard.cpp         	Manufacturer ID: 00
+00411	0265	taskClock.ino         	Setting channel times
+00411	0265	taskClockCycled.ino   	Cycled: settle complete
+00412	0266	SM_sdcard.cpp         	OEM ID:   
+00412	0266	SM_ublox.cpp          	Set Full Power
+00414	0268	SM_sdcard.cpp         	Product:      
+00415	0269	SM_sdcard.cpp         	Version: 0.0
+00416	0270	SM_sdcard.cpp         	Serial number: 0x00000000
+00417	0271	SM_sdcard.cpp         	Manufacturing date: 0/0
+00420	0272	SM_clockSync_calibration.cpp	AGE_XFER: mode= calc=0 stored=0 diffPct=0.00 use=0 status=
+00421	0273	SM_ublox.cpp          	Set Low Power
+00421	0273	taskClockTracking.ino 	Tracking: DS3231 re-sync required (phase target out of range)
+00422	0274	SM_miniseed_lib.cpp   	 record time discontinuity: expected RTC 0, got 0 (0 ticks)
+00423	0275	SM_config.cpp         	Initialize string read:
+00425	0277	SM_clockSync_calibration.cpp	AGE_XFER_MISMATCH: mode= calc=0 stored=0; keeping stored
+00425	0277	SM_miniseed_lib.cpp   	First Sample: 0 at RTCtime 0, unixTime 0, unixTimeOffset 0
+00427	0279	SM_ublox.cpp          	Set max search to 0 secs
+00427	0279	taskRecord.ino        	Cannot flush null MiniSEED file
+00434	0284	SapphireMiniLogger.ino	Button Change state to 0
+00435	0285	taskClock.ino         	RTC failed to interrupt! Can't get a jamset lock!
+00435	0285	taskRecord.ino        	SPI timeout flushing MiniSEED file
+00437	0287	SM_miniseed_steim.cpp 	w0: 0X00000000
+00437	0287	taskClockCycled.ino   	Cycled: arrival jam=0 rtcOk=0 settleNs=0 stableNeed=0 minObs=0 maxObs=0
+00445	0293	SM_clockSync_tracking.cpp	tracking: phase=0 rawRate=0 filtRate=0 aging=0 mode=
+00447	0295	SM_clockSync_cycle.cpp	CYC_OBS: rtc=0 ph=0 ageCur=0 perm=0 tmp=0 raw=0
+00450	0296	SM_ublox.cpp          	UBLOX Config: 
+00450	0296	configSetup.cpp       	>>FRAM patchlevel mismatch
+00451	0297	SM_clockSync_calibration.cpp	CLOCKCAL_AGING: saved Q8 0 (0 C)
+00451	0297	Threads.ino           	LOG overflow on DLHR header
+00453	0299	taskClock.ino         	Setting to 0 dumped samples
+00453	0299	taskRecord.ino        	Flushed mseed sd: 0 maxSamps of 0 (), reserve used 0 of 0 ms, 0 ms
+00454	0300	configSetup.cpp       	
+00454	0300	taskSample.ino        	Slew 0, Temp 0
+00455	0301	SM_fram.cpp           	WRITE crc=00000000 len=0
+00455	0301	Threads.ino           	LOG overflow on BMP header
+00457	0303	SM_fram.cpp           	POSTWRITE verify=00000000 header=00000000
+00460	0304	Threads.ino           	LOG overflow on ACC header
+00461	0305	SM_fram.cpp           	WRITE full block:
+00461	0305	SM_miniseed_lib.cpp   	Dumped: 
+00461	0305	SM_ublox.cpp          	GNSS not answering: power-cycling the receiver and restarting the UART
+00467	0311	SM_sdcard.cpp         	SD file update time: 0/00/00T00:00:00
+00467	0311	taskClock.ino         	checkJamset
+00470	0312	SM_clockSync_calibration.cpp	ClockCal saving defaults (unsupported FRAM version)
+00470	0312	Threads.ino           	Wrote headers
+00471	0313	taskClock.ino         	Jamset check failed: no valid observations
+00472	0314	SM_miniseed_lib.cpp   	\t\tSamp Rate: 0
+00473	0315	configSetup.cpp       	Parsing Defaults
+00474	0316	SM_sdcard.cpp         	trying 
+00475	0317	SM_ublox.cpp          	GNSS configuration complete after 0 failed attempt(s)
+00475	0317	taskClock.ino         	Epoch error 0 sec
+00476	0318	SM_clockSync.cpp      	RANGE_RESYNC: edge missed try=0 start=0 dt=0 edge=0 bus=0 hi0=0 ph8=0 pass=0/0
+00476	0318	SM_miniseed_lib.cpp   	\tTime: 
+00477	0319	SM_miniseed_lib.cpp   	\tTC: 0
+00477	0319	SM_ublox.cpp          	GNSS configuration complete
+00477	0319	configSetup.cpp       	===>Default config<===
+00477	0319	taskRecord.ino        	ATTN: buffers dumped, directory updated (0 ms)
+00500	0320	SM_miniseed_lib.cpp   	\tCF(sel) 0 0 0
+00500	0320	SM_sdcard.cpp         	Opening miniseed file: 
+00501	0321	SM_miniseed_lib.cpp   	\tQF(mt): 0 0
+00502	0322	SM_miniseed_lib.cpp   	\tBlock 
+00502	0322	configSetup.cpp       	Inconsistent patch level in SM_config defaults!!!
+00502	0322	taskClock.ino         	Jamset check passed: epoch error 0 sec
+00503	0323	SM_clockSync.cpp      	RANGE_RESYNC: re-marked on try 0
+00503	0323	SM_miniseed_lib.cpp   	\tSample Count 0
+00504	0324	SM_miniseed_lib.cpp   	\tCuml 0
+00505	0325	SM_sdcard.cpp         	SPI mutex timeout opening miniseed file for serial 0
+00505	0325	SM_ublox.cpp          	Configuration for GNSS failed!  Retry: msg 0/0 (class 0x00 id 0x00)  tries=0 rx=0 nak=0 wrongAck=0 drained=0
+00506	0326	SM_clockSync_calibration.cpp	ClockCal save ", ok ? "ok" : "failed
+00507	0327	SM_clockSync.cpp      	RANGE_RESYNC: PPS edge not seen in the window
+00510	0328	configSetup.cpp       	Loading generic config from SD card
+00511	0329	taskClock.ino         	doJamset
+00513	0331	configSetup.cpp       	ATTN: FRAM config ignored, using defaults
+00514	0332	SM_fram.cpp           	FRAM config request too large: 0
+00514	0332	taskClockCycled.ino   	Cycled: arrival ph=0 hold=0 s
+00515	0333	SM_ublox.cpp          	GNSS initial configuration failed after 0 attempts!!
+00515	0333	configSetup.cpp       	Loading previous saved config from FRAM
+00522	0338	SM_clockSync.cpp      	RANGE_RESYNC: DS3231 re-marked at the PPS, old target 0 ns, write lag 0 us (wake 0 wait 0 write 0), ph8=0 pass=0/0
+00532	0346	configSetup.cpp       	incrSerial step 0 (config has 0)
+00535	0349	taskRecord.ino        	SPI timeout dumping high-water channel 0
+00541	0353	SM_clockSync.cpp      	calSlew: 0/0 at 0 + 0
+00541	0353	taskRecord.ino        	Random dump triggered
+00545	0357	SM_miniseed_lib.cpp   	Clear
+00545	0357	configSetup.cpp       	Serial number 0 kept from FRAM
+00546	0358	taskRecord.ino        	Next random dump at 0
+00553	0363	Sensors.ino           	Setup INA219
+00554	0364	taskClock.ino         	Using clock time rather than GPS for Jamset!
+00556	0366	SM_ublox.cpp          	Max power on will stop at millis 0 (search limit 0 s)
+00557	0367	taskClock.ino         	Jamset failed: keeping the time from the last good jamset
+00557	0367	taskSample.ino        	Unknown format!
+00560	0368	SM_clockSync_pps.cpp  	Capture: 0 ->(0)0
+00561	0369	SM_clockSync_tracking.cpp	TRACK: mode= ph=0 rawR=0 filt=0 fErr=0 dRate=0 dQ8=0 stateQ8=0 
+00561	0369	SM_config.cpp         	Converted '' to 0
+00565	0373	taskSample.ino        	Sample Buffer Overrun! channel 0, 0 @ 0(RTCsampleCount)
+00570	0376	SM_clockSync.cpp      	PHASE_CAPTURE: rtc=0 phase=0 aging=0
+00570	0376	taskRecord.ino        	SPI timeout dumping high-water SOH
+00571	0377	SM_sdcard.cpp         	New day detected, resetting file number
+00574	0380	SM_sdcard.cpp         	Continuing with the same day, file number 0
+00574	0380	taskSample.ino        	Sample Overrun Recovery! channel 0, add 0 ms to reserve
+00577	0383	SM_miniseed_lib.cpp   	Highwater Mark for (0): 0 of 0 
+00601	0385	SM_clockSync_cycle.cpp	CYC_TMP: ph=0 abs=0 tau=0 desiredRate=0 ageRate=0 deltaAge=0 cmdAge=0 perm=0
+00601	0385	SM_sdcard.cpp         	trying 
+00601	0385	SapphireMiniLogger.ino	ATTN: hold the button 5 s to confirm (release early to cancel)
+00602	0386	configSetup.cpp       	Can't open FRAM configuration for write
+00605	0389	SM_sdcard.cpp         	Opening MiniSEED file: 
+00607	0391	configSetup.cpp       	Writing JSON configuration to FRAM
+00610	0392	SM_clockSync.cpp      	gnss Reject: Fix 0, ok 0, Pdop: 0, hAcc: 0, onTime: 0 (0 rejected since last line)
+00610	0392	Sensors.ino           	Setup DLHR
+00610	0392	taskRecord.ino        	Recording thread waiting to start
+00612	0394	SM_clockSync_pps.cpp  	processPPS: reject delta=(0)0 ds=(0)0 gnss=(0)0
+00612	0394	Sensors.ino           	DLHR not being recorded!
+00612	0394	configSetup.cpp       	Can't serialize FRAM configuration
+00613	0395	SM_clockSync_cycle.cpp	CYC_SEL: skip meas=0 dep=0 keepQ8=0
+00613	0395	taskRecord.ino        	Startup threadRecording
+00616	0398	Sensors.ino           	DLHR Not detected!
+00617	0399	SM_clockSync.cpp      	config: maxPdop 0, maxhAcc 0
+00621	0401	SM_sdcard.cpp         	Checking directory 
+00624	0404	SM_sdcard.cpp         	Using directory 
+00624	0404	configSetup.cpp       	Can't commit FRAM configuration
+00625	0405	SM_clockSync.cpp      	gnssQualityOK: Fix 0, Pdop: 0, hAcc: 0
+00626	0406	SM_sdcard.cpp         	Failed to make  directory
+00633	0411	SapphireMiniLogger.ino	===== ATTN startup menu: press ATTN within 0 s =====
+00633	0411	Sensors.ino           	Unknown Sample Rate
+00635	0413	SapphireMiniLogger.ino	  0 press: ", k, k == 1 ? "  " : "es
+00636	0414	Sensors.ino           	Checking integrity of DLHR low pressure sensor
+00636	0414	taskClock.ino         	powerDown
+00637	0415	SM_config.cpp         	>>DS3231 lost power
+00641	0417	SM_ublox.cpp          	GNSS power on
+00643	0419	taskRecord.ino        	R
+00644	0420	taskRecord.ino        	Recording loop at 0
+00645	0421	SM_clockSync_cycle.cpp	CYC_SEL: off=0 filt=0 depQ8=0 ageRate=0 rawDQ8=0 gainDQ8=0
+00645	0421	SM_config.cpp         	 Local time: 0000/00/00T00:00:00
+00645	0421	configSetup.cpp       	Starting SD card write
+00647	0423	SM_config.cpp         	>>DS3231 time is incorrect - reset to default
+00650	0424	taskClock.ino         	GNSS: Shutdown
+00651	0425	SM_clockSync_cycle.cpp	CYC_SEL: oldQ8=0 newQ8=0 qRes=0 gain=0/0
+00653	0427	SM_config.cpp         	>>DS3231 has preserved time
+00654	0428	Sensors.ino           	DLHR no response (try 0/0), waiting 0 s for temp
+00655	0429	SM_miniseed_lib.cpp   	Waiting 0
+00655	0429	SapphireMiniLogger.ino	ATTN: press 0
+00655	0429	taskClock.ino         	GNSSsetStart
+00661	0433	SM_config.cpp         	>>I2C Scanning...
+00661	0433	configSetup.cpp       	Checking file 
+00662	0434	SM_ublox.cpp          	GNSS power off after 0 sec
+00663	0435	Sensors.ino           	I2C LOCKUP!
+00663	0435	configSetup.cpp       	RUN_NUM: fram=0 sdStart=0 chosen=0
+00664	0436	SM_clockSync_pps.cpp  	processPPS: delta=0 rtc=0 gps=0
+00664	0436	taskRecord.ino        	Swap file delta 0 ms
+00666	0438	Sensors.ino           	DLHR no response; temp stabilization may be needed
+00667	0439	taskClock.ino         	startupDelay
+00670	0440	SM_sdcard.cpp         	Preallocating 0 directory entries
+00670	0440	Sensors.ino           	DLHR sensor (BDF) appears to be functional
+00670	0440	configSetup.cpp       	Can't save lastRunNum to FRAM ClockCal
+00671	0441	taskClock.ino         	0 more minutes to GNSS start
+00672	0442	SM_fram.cpp           	FRAM config is absent or invalid
+00676	0446	SM_fram.cpp           	FRAM config:
+00676	0446	SM_ublox.cpp          	Power Off - expired after 0 ms
+00676	0446	SapphireMiniLogger.ino	ATTN: 0 press -> ", presses, presses == 1 ? "" : "es
+00676	0446	Sensors.ino           	DLHR Sample Rate: 0, Averaging is 0x00
+00676	0446	configSetup.cpp       	Using file 
+00701	0449	SapphireMiniLogger.ino	ATTN:  confirmed
+00701	0449	configSetup.cpp       	Can't open SD JSON config file  for write
+00703	0451	SM_sdcard.cpp         	Preallocating 0
+00703	0451	SapphireMiniLogger.ino	ATTN:  not confirmed -> normal boot
+00705	0453	Sensors.ino           	DLHR: elapsed for INT32 sample: 0uS, 0.00 SPS
+00707	0455	Sensors.ino           	DLHR sensor ROM corrupted!  Chip must be replaced!!!
+00713	0459	taskClock.ino         	Cycled needs GNSS period>0
+00714	0460	SM_miniseed_lib.cpp   	Can't write header for 
+00714	0460	taskClockCycled.ino   	Cycled: obs=0 ph=0 st=0 done=0
+00715	0461	SM_fram.cpp           	FRAM config is 0 of 0 bytes
+00716	0462	SM_clockSync_pps.cpp  	PPS done: GNSS 0 vs gpsPPS 0 epochErr=0 delta=0
+00716	0462	configSetup.cpp       	WARNING:  did not parse; kept as 
+00717	0463	taskClock.ino         	surveyCycle>0 needs surveyWindow_min>0
+00717	0463	taskClockCycled.ino   	Cycled: gates obs=0 phase=0 corr=0 (minObs=0 phaseTh=0)
+00720	0464	SM_clockSync_capture.cpp	tick phase: RTC EVCTRL=0x0000 USRRDY2=0
+00720	0464	configSetup.cpp       	WARNING:  did not parse and can't be renamed to ; replacing it
+00721	0465	SM_sdcard.cpp         	Can't sd.begin
+00721	0465	Sensors.ino           	DLHR: elapsed for FLOAT sample: 0.000000Pa, 0uS, 0.00 SPS
+00722	0466	SM_ublox.cpp          	GNSS already unpowered, skipping gnssOff configuration
+00723	0467	Threads.ino           	Voltage(0.00) < gnss.minVoltage (0.00)
+00723	0467	taskClock.ino         	Begin GNSS
+00724	0468	Sensors.ino           	DLHR: Reference: 0.0000
+00724	0468	configSetup.cpp       	Writing template config.jsn
+00726	0470	SM_sdcard.cpp         	SD card file:  unable to open for write
+00726	0470	configSetup.cpp       	Can't open SD JSON config file  for write
+00726	0470	taskClock.ino         	GNSS: Can't Begin
+00727	0471	taskClock.ino         	Something wrong with GNSS module!!
+00727	0471	taskClockCycled.ino   	Cycled: CAPTURE progress dt=0 s obs=0 phase=0 stable=0 done=0
+00732	0474	Sensors.ino           	DLHR Header
+00734	0476	Sensors.ino           	DLHR not being recorded!
+00736	0478	SM_clockSync_pps.cpp  	
+00736	0478	SM_sdcard.cpp         	Opening  for write
+00736	0478	taskClock.ino         	trying to set aging offset to 0
+00740	0480	SM_sdcard.cpp         	Can't sd.begin
+00740	0480	taskClockCycled.ino   	Cycled: acquire complete reason= obs=0 stable=0 phase=0
+00741	0481	Threads.ino           	LVD shutdown (GNSS mode 0): voltage (0.00) < gnss.minVoltage (0.00)
+00743	0483	taskClock.ino         	Aging set count=0" /* q8=0
+00744	0484	SM_sdcard.cpp         	Removing old  file
+00745	0485	SM_clockSync_pps.cpp  	RTE_: since=0 med=0 err=0 nearest=0 nearest-ref=0 wrapped=0 eRaw=0 corr=0 ph=0 
+00745	0485	configSetup.cpp       	ATTN:  renamed to 
+00746	0486	SM_config.cpp         	I2C device found at address 00 - 
+00746	0486	SM_sdcard.cpp         	Can't remote file!! SD card format problem?
+00747	0487	SM_miniseed_lib.cpp   	Write fail at sample 0 of  (0)
+00747	0487	configSetup.cpp       	ATTN: can't rename  to 
+00751	0489	SM_config.cpp         	Unknown error at address 00
+00752	0490	SM_clockSync.cpp      	AGING_VERIFY: wrote 0 read 0, retrying
+00752	0490	Threads.ino           	LVD shutdown: voltage (0.00) < battery cutoff (0.00)
+00753	0491	SM_sdcard.cpp         	SD card file:  unable to open for write
+00755	0493	SM_clockSync_pps.cpp  	RTE_SRC: prev window hw=0 rule=0
+00757	0495	SM_clockSync.cpp      	AGING_VERIFY: still 0 after retry
+00760	0496	SM_config.cpp         	No I2C devices found\n
+00761	0497	SM_clockSync_cycle.cpp	CYC_START: invalidate jam=0 rtcOk=0
+00761	0497	Threads.ino           	DS3231 Temperature 0
+00762	0498	SM_config.cpp         	    done
+00762	0498	SM_sdcard.cpp         	Opening  for write", fname, truncate ? " (replace)" : "
+00763	0499	SM_clockSync_pps.cpp  	RTE_STEP: eRaw 0->0 ph 0->0 tNext=0
+00764	0500	SM_sdcard.cpp         	SPI mutex timeout opening 
+00765	0501	SM_clockSync.cpp      	AGING_FAIL: req=0 cur=0
+00773	0507	SM_clockSync_cycle.cpp	CYC_START: generation mismatch 0/0
+00774	0508	SM_clockSync_pps.cpp  	RTE_HW: n=0 eHw=0 eRule=0 eRaw=0 lag=0 rd=0 tk=0 cm=0 cmTk=0 ph=0
+00774	0508	SM_miniseed_lib.cpp   	Corrected  sample count by 0 to 0
+00775	0509	SM_ublox.cpp          	GNSS receiver time cleared (CFG-RST rtc, GNSS-only restart)
+00777	0511	SM_sdcard.cpp         	Attempting to open  for read
+01001	0513	SM_clockSync_pps.cpp  	RTE_HW2: n=0 errHw=0 errRule=0 diff=0 rs=0
+01001	0513	SM_sdcard.cpp         	Can't sd.begin
+01002	0514	taskClock.ino         	Clock Setup Complete
+01004	0516	SM_clockSync_capture.cpp	TCC0 enabled: COUNT=0 PER=0 CTRLA=0x00000000 EVCTRL=0x00000000
+01004	0516	Sensors.ino           	DLHR returns PROM checksum error:  Must be replaced!!
+01005	0517	SM_sdcard.cpp         	SD card file:  does not exist
+01006	0518	SM_clockSync_cycle.cpp	CYC_START: age mismatch depQ8=0 curQ8=0
+01007	0519	SM_clockSync_capture.cpp	EVSYS ready: CHSTATUS=0x00000000
+01010	0520	SM_miniseed_lib.cpp   	Corrected  sample count by 0 to 0
+01011	0521	SM_sdcard.cpp         	SD card file:  unable to open for read
+01014	0524	Threads.ino           	Health: stack free SOH 0 clock 0 samp 0 rec 0 idle 0 words, heap free 0 min 0
+01017	0527	SapphireMiniLogger.ino	
+01021	0529	SM_clockSync_cycle.cpp	CYC_START: dep=0 depQ8=0 curQ8=0
+01021	0529	SM_config.cpp         	===>SD card size is zero!
+01022	0530	SM_config.cpp         	FRAM size is zero
+01022	0530	taskClock.ino         	GNSS power on for test
+01024	0532	SM_clockSync_cycle.cpp	CYC_START: depGen=0 contGen=0 expRate=0 expValid=0
+01024	0532	SM_config.cpp         	Compiled Time is 0:  
+01025	0533	Threads.ino           	Aging: target 0 Q8 emit 0
+01025	0533	taskSample.ino        	SMPH alarm 0 0 0 0 0 0 0 0 (RTC count mod 8, 0..7)
+01031	0537	SapphireMiniLogger.ino	
+01031	0537	taskClock.ino         	GNSS receiver off for test
+01031	0537	taskSample.ino        	SMPH start 0 0 0 0 0 0 0 0
+01032	0538	SM_config.cpp         	clockCal import rejected; table unchanged
+01032	0538	SapphireMiniLogger.ino	
+01033	0539	SapphireMiniLogger.ino	
+01034	0540	SapphireMiniLogger.ino	
+01034	0540	Threads.ino           	RTC drift: 0 ticks in 0 s since jam (0 ppb)
+01035	0541	SapphireMiniLogger.ino	
+01035	0541	taskSample.ino        	SMPH end   0 0 0 0 0 0 0 0
+01036	0542	SapphireMiniLogger.ino	
+01037	0543	SapphireMiniLogger.ino	
+01040	0544	SapphireMiniLogger.ino	
+01041	0545	SapphireMiniLogger.ino	
+01041	0545	taskSample.ino        	SMPH lat(start-alarm ticks 0..7,8+) 0 0 0 0 0 0 0 0 0
+01042	0546	SapphireMiniLogger.ino	
+01043	0547	SM_config.cpp         	WARNING: clockCal object version 0 ignored (this firmware uses 0); remove it from config.jsn
+01043	0547	Threads.ino           	32k phase: 0 ns, 0 edges (0 steps), slope 0 ppb over 0 s
+01045	0549	SapphireMiniLogger.ino	
+01045	0549	taskSample.ino        	SMPH pps 0 0 0 0 0 0 0 0 (RTC count mod 8 at PPS ISR)
+01051	0553	SM_clockSync_cycle.cpp	CYC_ANCHOR: arrival ph=0 (last 0) rtc=0 (last 0)
+01051	0553	SapphireMiniLogger.ino	
+01052	0554	SapphireMiniLogger.ino	
+01052	0554	Threads.ino           	32k line class:  (0 edges in 0 s, 0 ppb)
+01053	0555	SapphireMiniLogger.ino	
+01054	0556	SM_config.cpp         	WARNING: duplicate clockCal object in config.jsn: clockCal overlay ignored
+01054	0556	SapphireMiniLogger.ino	
+01055	0557	SapphireMiniLogger.ino	
+01056	0558	SM_clockSync.cpp      	HOLD_AGE_FREEZE: targetQ8=0 fixedAge=0
+01056	0558	SapphireMiniLogger.ino	
+01056	0558	Threads.ino           	32k edge fixes: 0 (net 0 edges)
+01057	0559	SapphireMiniLogger.ino	
+01057	0559	configSetup.cpp       	Too many reboots: clockCal overlay changed between parse and apply
+01060	0560	SapphireMiniLogger.ino	
+01061	0561	SM_clockSync_cycle.cpp	CYC_ANCHOR: arrival fallback to single observation ph=0
+01061	0561	SapphireMiniLogger.ino	
+01062	0562	SapphireMiniLogger.ino	
+01062	0562	Threads.ino           	tick vs GNSS PPS: 0 ns, phase target 0 ns
+01063	0563	taskSample.ino        	SMPT n=0 avg/max us dlhr 0/0 bmp 0/0 acc 0/0 bat 0/0 ads 0/0
+01064	0564	taskClock.ino         	Sync: start ", c.continueAfterHold ? "calibrate" : "oneshot
+01065	0565	SM_config.cpp         	WARNING: clockCal field  invalid or missing: clockCal overlay ignored
+01065	0565	Sensors.ino           	Setup BMP388
+01071	0569	taskSample.ino        	SMPT2 bus 0/0 ds3231cvt 0/0 pass 0/0
+01072	0570	Sensors.ino           	BMP decimation rate must be less than or equal to BMP_T rate
+01073	0571	Threads.ino           	RTC time error: 0 ns (+ = RTC ahead), age 0 ms, gain 0 ppb , bound 0 ns
+01074	0572	configSetup.cpp       	--config initialization--
+01074	0572	taskClock.ino         	Sync: power up
+01102	0578	Threads.ino           	RTC bias:  b=0 ppb gFilt=0 ppb", clocksync.rtcBiasIsActive() ? "active" : "off
+01107	0583	SM_clockSync_pps.cpp  	LINE_CLASS: class 0 -> 0, edges 0 in 0 s (acc 0 in 0 s, net now 0), bad for 0 s, 0 windows
+01112	0586	taskClockCycled.ino   	Cycled: entering jamset
+01115	0589	SM_clockSync.cpp      	FRAC_FAIL: req=0 cur=0 tgtQ8=0
+01115	0589	SM_clockSync_cycle.cpp	CYC_RTCERR: arrival err=0 ns  age=0 ms gain=0 ppb  bound=0 ns", (long)re, hv ? "ok" : "none
+01116	0590	SM_clockSync_pps.cpp  	LINE_CLASS: EXTRA_EDGES on a patched line: check the 32 kHz pull-up
+01116	0590	taskClock.ino         	Sync: lock acquired
+01120	0592	taskClockCycled.ino   	Cycled: jamset failed, invalidating anchor and going OFF
+01121	0593	SM_clockSync_pps.cpp  	LINE_CLASS: FRAM write failed
+01122	0594	SapphireMiniLogger.ino	
+01123	0595	SapphireMiniLogger.ino	===>Running version () 0.0.0
+01124	0596	Sensors.ino           	Unknown Sample Rate
+01125	0597	SM_clockSync.cpp      	FRAC_STEP: tgtQ8=0 acc=0 emit=0 wr=0 n=0
+01127	0599	Sensors.ino           	Error accessing BMP sensor at 0x00
+01127	0599	taskSample.ino        	Startup threadSample
+01130	0600	taskSample.ino        	Heap Size: 0
+01137	0607	SM_clockSync_cycle.cpp	CYC_ARR_PH: ph=0 T=0 cC depValid=0 tgtQ8=0 depQ8=0
+01137	0607	Sensors.ino           	BMP oversampling for 0 Hz: pressure code 0, temperature code 0, read every 0 passes
+01141	0609	configSetup.cpp       	=====>Final Config<=====
+01141	0609	taskClockCycled.ino   	Cycled: jamset+cal done, settling
+01147	0615	SM_clockSync_cycle.cpp	CYC_ARR: anchor invalid depGen=0 contGen=0 rtc=0
+01147	0615	Sensors.ino           	BMP: elapsed for INT32 sample: 0 uS, 0.00 SPS
+01147	0615	taskSample.ino        	I2C LOCKUP!
+01150	0616	SM_ublox.cpp          	Accepted message 0000
+01154	0620	SM_clockSync.cpp      	HOLD_AGE_FREEZE: targetQ8=0 fixedAge=0
+01155	0621	Sensors.ino           	BMP: elapsed for FLOAT sample: 0 uS, 0.00 SPS
+01156	0622	SM_ublox.cpp          	Found NMEA message!! Probably need a reset
+01156	0622	Sensors.ino           	BMP Pressure: 0.00, Temperature: 0.00
+01156	0622	configSetup.cpp       	SD JSON clockCal overlay already applied at an earlier boot: not applied again (remove it from config.jsn)
+01160	0624	taskClock.ino         	Sync: servo capture active
+01161	0625	SM_clockSync.cpp      	FRAC_INIT: tgtQ8=0 emit=0 acc=0
+01161	0625	configSetup.cpp       	Applying SD JSON clockCal overlay
+01162	0626	SM_clockSync_cycle.cpp	CYC_ARR: invalid elapsed dep=0 arr=0
+01163	0627	taskSample.ino        	Interrupt at 0 ticks
+01164	0628	taskSample.ino        	Startup sampling
+01171	0633	configSetup.cpp       	WARNING: clockCal overlay not applied (failed validation at apply); the FRAM calibration is kept
+01172	0634	SM_ublox.cpp          	Sending getSecId
+01173	0635	taskSample.ino        	loopCount 0, rtc_sampleCount 0
+01175	0637	SM_clockSync_cycle.cpp	CYC_ARR_OK: elapsed=0 offRate=0 depGen=0 contGen=0
+01175	0637	taskClock.ino         	Sync: switching to continuous PPS processing
+01176	0638	SM_ublox.cpp          	Looking for SecID
+01177	0639	configSetup.cpp       	WARNING: clockCal overlay applied but not saved to FRAM; the next boot tries again
+01177	0639	taskClockCycled.ino   	Cycled: start period=0 minOn=0 minObs=0 maxObs=0 settleNs=0 surveyNs=0 stable=0
+01201	0641	SM_clockSync_pps.cpp  	EDGE_FIX: class= +0 edge(s), target +0 counts -> 0 ns, n=0
+01202	0642	SM_clockSync.cpp      	FRAC_TARGET: tgtQ8=0 changed=0
+01202	0642	SM_ublox.cpp          	Security ID found
+01206	0646	SM_config.cpp         	WARNING: unsupported clockCalVersion 0
+01211	0649	SM_ublox.cpp          	Time Expired!
+01211	0649	SapphireMiniLogger.ino	unable to open  for write
+01212	0650	SM_config.cpp         	WARNING: clockCal invalid field signature
+01214	0652	SM_clockSync_pps.cpp  	RANGE_RESYNC: requested, target 0 ns
+01216	0654	SM_config.cpp         	WARNING: clockCal invalid field flags
+01220	0656	taskSample.ino        	loopCount reboot!
+01222	0658	SM_clockSync.cpp      	FRAC_SUSP: tgtQ8=0 emit=0 acc=0
+01224	0660	SM_config.cpp         	WARNING: clockCal full record crc mismatch: overlay ignored (the FRAM calibration is kept)
+01225	0661	taskSample.ino        	Call with nsamples==0
+01227	0663	taskSample.ino        	Call with nsamples==0
+01230	0664	SM_clockSync_cycle.cpp	CYC_ARR_SLIP: n=0 off=0 exp=0 jump=0 limit=0 rejected (0 of 0)
+01231	0665	SapphireMiniLogger.ino	Old Errors
+01232	0666	SM_config.cpp         	WARNING: clockCal invalid field agingTransferNsPerCount
+01233	0667	SM_clockSync.cpp      	HOLD_AGE_RESUME
+01233	0667	taskSample.ino        	Missed 0 samples
+01235	0669	SapphireMiniLogger.ino	No Errors in history
+01236	0670	taskSample.ino        	Missed 0 samples
+01237	0671	configSetup.cpp       	LINE_TYPE: ", clocksync.getLineTypeName(), clocksync.getLineTypeDeclared() ? " (declared)" : "
+01240	0672	taskSample.ino        	Missed 0 samples
+01241	0673	SM_clockSync_cycle.cpp	CYC_ARR_SLIP: n=0 off=0 exp=0 jump=0 limit=0 accepted after 0 rejects
+01242	0674	SM_clockSync_pps.cpp  	PHASE_TARGET: kept, 0 counts = 0 ns n=0
+01243	0675	SM_clockSync.cpp      	FRAC_RESUME: tgtQ8=0 acc=0
+01243	0675	SM_ublox.cpp          	Flush GNSS: 0ms since last message
+01246	0678	configSetup.cpp       	=====>Final Config<=====
+01252	0682	SM_config.cpp         	Parsing JSON segment 0
+01252	0682	configSetup.cpp       	Can't apply clockCal
+01252	0682	taskClock.ino         	Start GNSS Calibration Run
+01253	0683	SapphireMiniLogger.ino	I2C pre-clear: SDA=0 SCL=0
+01253	0683	configSetup.cpp       	Can't save clockCal
+01255	0685	SM_config.cpp         	JSON segment 0 failed
+01255	0685	SapphireMiniLogger.ino	I2C Status:
+01256	0686	SapphireMiniLogger.ino	
+01256	0686	configSetup.cpp       	JSON parse max usage 0 of 0 bytes, build max 0 of 0 bytes (this boot)
+01260	0688	SapphireMiniLogger.ino	I2C post-clear: rc=0 SDA=0 SCL=0
+01261	0689	SM_clockSync_pps.cpp  	PHASE_TARGET: 0 counts = 0 ns (tick phase tpD=0 ns) n=0
+01261	0689	SapphireMiniLogger.ino	Can't reset I2C bus!!
+01263	0691	SapphireMiniLogger.ino	Scan Complete
+01263	0691	taskClock.ino         	Begin Clocksync Thread
+01264	0692	configSetup.cpp       	SETUP_STACK gap/depth: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0 painted 0
+01267	0695	SM_config.cpp         	No JSON segments found
+01270	0696	SM_clockSync_pps.cpp  	PHASE_TARGET: no tick phase, target left at 0
+01270	0696	configSetup.cpp       	SETUP_HEAP growth: 0 0 0 0 0 0 0 0
+01271	0697	taskClock.ino         	Startup threadClocksync
+01273	0699	SM_ublox.cpp          	3D Lock
+01274	0700	configSetup.cpp       	SETUP_MARGIN: min gap 0 at checkpoint 0, depth 0, heap 0, painted 0
+01274	0700	taskSample.ino        	Sample Overrun! 0 @ 0(RTCsampleCount)
+01276	0702	SM_config.cpp         	WARNING: clockCal overlay in config.jsn ignored (see above); the rest of the config is used
+01277	0703	SM_clockSync_cycle.cpp	CYC_OFF_FILT: raw=0 filt=0
+01300	0704	SM_ublox.cpp          	GNSS contiguous fix
+01300	0704	configSetup.cpp       	=====>End Config<=======
+01300	0704	taskSample.ino        	Sample Overrun Recovery! 0 @ 0(RTCsampleCount)
+01301	0705	SapphireMiniLogger.ino	RTC Clock init for sleep until
+01302	0706	taskClock.ino         	Ending ClockSync Thread
+01303	0707	SM_clockSync_cycle.cpp	CYC_ARR: depPh=0 arrPh=0 dt=0
+01303	0707	SM_ublox.cpp          	GNSS time is NOT contiguous: 0 vs 0
+01303	0707	taskClockCycled.ino   	Frequency survey: starting 0 cycles
+01305	0709	taskSample.ino        	Sample Overrun! 0 @ 0(RTCsampleCount)
+01307	0711	SM_clockSync_cycle.cpp	CYC_ARR: off=0 depQ8=0
+01307	0711	SM_config.cpp         	Parsed 0 JSON segment(s)
+01311	0713	Sensors.ino           	Setup the accelerometer
+01312	0714	SM_ublox.cpp          	GNSS fix rejected: tAcc=0 ns flags=0x00 sv=0 total=0
+01312	0714	Sensors.ino           	Probing for address
+01313	0715	SM_clockSync_pps.cpp  	TICK_RAW  : cc=0 c2=0 age=0 dG=0 frac=0 d=0
+01314	0716	SapphireMiniLogger.ino	Begin GNSS
+01314	0716	Sensors.ino           	No acceleromter found
+01315	0717	SM_config.cpp         	Parsing default config
+01316	0718	SapphireMiniLogger.ino	GNSS: Can't Begin
+01317	0719	SapphireMiniLogger.ino	Something wrong with GNSS module!!
+01317	0719	Sensors.ino           	Detected a LIS2DH12 accelerometer
+01321	0721	taskClock.ino         	Clock Sync : suspending
+01322	0722	SM_config.cpp         	defaultConfig: 0 bytes
+01324	0724	SM_ublox.cpp          	3D Lock, but no time fix: valid=0x00 (need 0x07), 0 PVT rejected
+01324	0724	Sensors.ino           	Detected a LIS2HH12 accelerometer
+01330	0728	SM_config.cpp         	Attempting hardware scan
+01331	0729	Sensors.ino           	Detected a IM42351 accelerometer
+01331	0729	taskClock.ino         	Start OneShot Mode
+01332	0730	SM_clockSync_cycle.cpp	CYC_ARR: first-cycle anchor capture ph=0 rtc=0
+01333	0731	SapphireMiniLogger.ino	RTC Clock initialized
+01334	0732	Sensors.ino           	Unknown accelerometer
+01335	0733	SM_clockSync_pps.cpp  	F32K: n=0 tccGnss=0 ppb tccDs=0 ppb rtc=0 ppb (0 ticks) age=0 T10=0
+01336	0734	SM_ublox.cpp          	No 3D Lock, Fix type: 0 (0 PVT without a 3D fix)
+01337	0735	SM_config.cpp         	Return from hardware scan
+01342	0738	SM_clockSync_pps.cpp  	TICK_PH: gnss N=0 ph=0 ns slope=0 ppb steps=0 edges=0 inv=0 | 
+01342	0738	SapphireMiniLogger.ino	Starting Watchdog Timer...
+01350	0744	SM_config.cpp         	Parsing input stream
+01350	0744	SapphireMiniLogger.ino	Not using watchdog!
+01351	0745	SM_ublox.cpp          	Restart Message!
+01353	0747	SapphireMiniLogger.ino	Not using Watchdog!
+01355	0749	Sensors.ino           	Setting up IIM42351 external clock
+01363	0755	SM_ublox.cpp          	GNSS silent for 60 s (0)
+01364	0756	SM_clockSync_pps.cpp  	processPPS: GNSS quality not OK
+01366	0758	SM_clockSync_pps.cpp  	processPPS: stale gnss=0 pps=0
+01377	0767	SM_ublox.cpp          	GNSS lock completed 0 of 0 tAcc=0 ns sv=0 rej=0
+01400	0768	SapphireMiniLogger.ino	LOW BATTERY: 0.00 V below fresh level 0.00 V for 
+01404	0772	Sensors.ino           	Turning on 32768 Hz IIM42351 external clocking
+01406	0774	Sensors.ino           	Setting up for IM42351
+01410	0776	Sensors.ino           	IM42351 initialized
+01412	0778	Sensors.ino           	IM42351 did NOT initialize
+01415	0781	Sensors.ino           	IM42351 Setting basic configuration
+01417	0783	Sensors.ino           	IIM42351 set basic config returned 0
+01420	0784	Sensors.ino           	IM42351 Starting test acqusition
+01424	0788	Sensors.ino           	IM42351 sample 0: 0 0.0
+01430	0792	SM_clockSync_cycle.cpp	CYC_COR_CMD: ph=0 st=0/0
+01430	0792	Sensors.ino           	IM42351 missed sample
+01432	0794	SM_clockSync_cycle.cpp	CYC_COR_CMD: ageCur=0 perm=0 
+01433	0795	Threads.ino           	LOG overflow on rtcbias record
+01434	0796	Sensors.ino           	IM42351 check buffer interrupt
+01437	0799	Threads.ino           	RTCB_DEP n=0 act=0 why=0 cls=0 toff=0 err=0 dErr=0 g=0 gs=0 N=0 amb=0/0
+01440	0800	SM_clockSync_cycle.cpp	CYC_COR_CMD: settled ph=0 st=0/0
+01441	0801	SM_clockSync_cycle.cpp	CYC_COR_CMD: ageCur=0 perm=0
+01444	0804	SM_clockSync_pps.cpp  	PHASE_TARGET: window ended, finished from 0 pair(s): 0 ns
+01444	0804	Threads.ino           	RTCB_CTL n=0 gf=0 et=0 b=0 bq8=0 P=0 app=0 cl=0 rte=0 bd=0/0
+01450	0808	SM_clockSync_cycle.cpp	CYC_COR: ph=0 st=0 done=0 perm=0 temp=0
+01451	0809	Threads.ino           	RTCB_RR n=0 tries=0 start=0 pin=0 ph8=0 pass=0/0 lag=0 wake=0 wait=0 wr=0
+01453	0811	Sensors.ino           	Buffer interrrupt at 0 samples
+01454	0812	Sensors.ino           	DRDY PIN is 0
+01455	0813	SM_ublox.cpp          	Send 0
+01457	0815	Threads.ino           	RTCB_ARR n=0 v=0 ph=0 exp=0 res=0 jam=0 act=0 tgt=0>0 off=0 offL=0
+01464	0820	Threads.ino           	RTCB_AGE n=0 lagMs=0 regDep=0 regArr=0 writes=0 lastWrMs=0
+01472	0826	Threads.ino           	RTCB_SLIP n=0 rej=0 acc=0
+01477	0831	Sensors.ino           	IM42351 0 accesses in 0 ms
+01477	0831	Threads.ino           	RTCB_EVENT n=0  why=0 b=0 ppb err=0 ns
+01501	0833	Sensors.ino           	IM42351 sample rate: 0.0 SPS
+01512	0842	Sensors.ino           	Setting up for LIS2HH12
+01520	0848	SapphireMiniLogger.ino	Initialized mseed channels
+01522	0850	SM_config.cpp         	loadFromJson Loading JSON from Stream
+01523	0851	SapphireMiniLogger.ino	Low Power Mode starts after 0 minutes (sample 0)
+01531	0857	SM_config.cpp         	JSON parse usage=0 capacity=0 overflowed=0
+01531	0857	SapphireMiniLogger.ino	Failed to create SPI bus mutex
+01533	0859	SapphireMiniLogger.ino	All static setup complete
+01533	0859	Sensors.ino           	Program Error!
+01535	0861	SM_config.cpp         	\n\n===============================>deserializeJson() failed: 
+01535	0861	Sensors.ino           	LIS2HH12 setup = testing rates
+01536	0862	SM_config.cpp         	doc usage=0 capacity=0 overflowed=0
+01540	0864	SM_config.cpp         	Buffer:  \n\n
+01551	0873	SM_config.cpp         	Found clockCal object in JSON
+01553	0875	SM_config.cpp         	Failed to parse clockCal
+01557	0879	Sensors.ino           	Unknown Sample Rate
+01561	0881	Sensors.ino           	Error accessing LIS2DH12
+01562	0882	SM_config.cpp         	Legacy clockCal thermal objects are unsupported; overlay rejected
+01564	0884	SM_ublox.cpp          	Read 0
+01565	0885	Sensors.ino           	LIS2DH12: Current rate (0-9): 0, scale (0-3): 0, mode(0-2)
+01576	0894	Threads.ino           	Low Power in 0:0:0
+01577	0895	SM_config.cpp         	WARNING: gnss.mode '' not recognised, kept mode 0
+01601	0897	Threads.ino           	Low Power in 0:0 
+01604	0900	Threads.ino           	Low Power in 0 seconds
+01606	0902	SM_ublox.cpp          	Wrong classID/msgID
+01613	0907	SM_clockSync_pps.cpp  	LINE_CLASS: no stored class
+01614	0908	SM_ublox.cpp          	Waiting on ack: 0/0
+01615	0909	Sensors.ino           	Accelerometer: no data ready within 100 ms
+01620	0912	SM_config.cpp         	version: 0.0.0
+01622	0914	SM_clockSync_pps.cpp  	LINE_CLASS: stored class  (0 edges in 0 s)
+01622	0914	Threads.ino           	Thread SOH started
+01624	0916	Sensors.ino           	Accelerometer: elapsed for ACC INT32 100 samples: 0uS, 0.00 SPS
+01626	0918	Threads.ino           	Thread SOH main loop
+01632	0922	Sensors.ino           	Accelerometer: no data ready within 100 ms
+01635	0925	SM_clockSync_pps.cpp  	LINE_CLASS: stored class erased
+01635	0925	SM_ublox.cpp          	Sending [0X00,0X00] 0 bytes
+01641	0929	Sensors.ino           	Accelerometer: elapsed for ACC FLOAT 100 samples: 0uS, 0.00 SPS
+01647	0935	Sensors.ino           	No acceleromter found
+01664	0948	Sensors.ino           	Unknown accelerometer
+01674	0956	Sensors.ino           	No acceleromter found
+01726	0982	Sensors.ino           	
+01742	0994	Sensors.ino           	Unknown accelerometer: 0x0
+02036	1054	SM_config.cpp         	WARNING: sdcard.syncTime_min 0 not allowed, kept 0
+02042	1058	SM_config.cpp         	WARNING: sdcard.filePeriod_min 0 not allowed, kept 0
+02106	1094	SM_config.cpp         	***WARNING*** Channel 5 must be OFF if running diagnostics
+02122	1106	SM_config.cpp         	No Match! (not a string)
+02130	1112	SM_config.cpp         	Converted '' to 0
+02134	1116	SM_config.cpp         	No Match! ''
+02351	1257	SM_clockSync_cycle.cpp	CYC_FIN: discontinuity jam=0 rtcOk=0
+02351	1257	SM_config.cpp         	JSON document overflowed during build: usage=0 capacity=0
+02375	1277	SM_config.cpp         	Failed to build JSON section 0
+02404	1284	SM_config.cpp         	Failed to stream ClockCal JSON
+02416	1294	SM_clockSync_cycle.cpp	CYC_RECOVER: skipped (, 0 of 0 commands at a clamp)
+02443	1315	SM_clockSync_cycle.cpp	CYC_RECOVER: 0 windows unsettled, permanent aging Q8 0 -> 0 (, off 0 
+02524	1364	SM_clockSync_cycle.cpp	CYC_REANCHOR: , departure ph=0 rtc=0 aging Q8 0
+02534	1372	SM_clockSync_cycle.cpp	CYC_FIN_FAIL: ok=0 fail=0 keep=0
+02543	1379	SM_clockSync_cycle.cpp	CYC_EXP_INVALIDATE: caller=finish-fail corr=0 invPhase=0 jam=0 rtcOk=0
+02556	1390	SM_clockSync_cycle.cpp	CYC_EXP_INVALIDATE: caller=finish-no-last-obs
+02600	1408	SM_clockSync_cycle.cpp	CYC_CLASS: off-rate 0 ns/s on a class 0 line, aging held
+02645	1445	SM_clockSync_cycle.cpp	CYC_SEL: skip long on-time 0 obs (limit 0), off=0 aging held
+02654	1452	SM_clockSync_cycle.cpp	CYC_SEL: long on-time 0 obs, off=0 ns/s, mean of the last 0 held 0 ns/s, learning
+02661	1457	SM_clockSync_cycle.cpp	CYC_SEL: long on-time 0 obs but off=0 ns/s is beyond 0, learning
+02717	1487	SM_clockSync_cycle.cpp	CYC_EXP_INVALIDATE: caller=finish-resume-failed
+02762	1522	SM_clockSync_cycle.cpp	CYC_ANCHOR: departure ph=0 (last 0) rtc=0 (last 0)
+02766	1526	SM_clockSync_cycle.cpp	CYC_ANCHOR: departure weak, using last single observation ph=0
+02776	1534	SM_clockSync_cycle.cpp	CYC_RTCERR: departure err=0 ns  age=0 ms gain=0 ppb  bound=0 ns", (long)re, hv ? "ok" : "none
+03014	1548	SM_clockSync_cycle.cpp	CYC_DEP_STATE: depValid=0 depGen=0 contGen=0 expValid=0
+03030	1560	SM_clockSync_cycle.cpp	CYC_FIN_OK: off=0 pred=0 tgtQ8=0
+03033	1563	SM_clockSync_cycle.cpp	CYC_DEP: ph=0 rtc=0 emit=0 acc=0
+03111	1609	SM_clockSync_cycle.cpp	CYC_PERIOD: 0 -> 0 s (, rate 0 ns/s, drift at 0 s = 0 us)
+03132	1626	SM_clockSync_cycle.cpp	CYC_PERIOD: 0 -> 0 s (rate 0 ns/s, doubled drift 0 us)
