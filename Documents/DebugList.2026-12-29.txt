@@ -177,11 +177,11 @@
 00254	0172	SM_clockSync_calibration.cpp	ClockCal recovered valid record from FRAM slot B
 00254	0172	SM_miniseed_lib.cpp   	Allocated sampleQ for 
 00254	0172	SM_sdcard.cpp         	DEBUG: Low Power Mode
-00254	0172	SapphireMiniLogger.ino	*** HARDFAULT in the previous run ***
 00260	0176	SM_sdcard.cpp         	SD 0 free clusters
 00261	0177	SM_sdcard.cpp         	Settting dateTime callback
 00261	0177	configSetup.cpp       	===>FRAM config<===
 00262	0178	SM_clockSync_calibration.cpp	ClockCal loaded
+00264	0180	SapphireMiniLogger.ino	*** HARDFAULT in the previous run ***
 00264	0180	taskClock.ino         	getLock
 00265	0181	SM_clockSync_calibration.cpp	AGE_XFER: source= value=0", stored ? "STORED" : "DEFAULT
 00265	0181	configSetup.cpp       	Can't get FRAM JSON config file
@@ -292,17 +292,17 @@
 00416	0270	taskRecord.ino        	Files remaining before reboot: 0
 00420	0272	SM_clockSync_calibration.cpp	AGE_XFER: mode= calc=0 stored=0 diffPct=0.00 use=0 status=
 00421	0273	SM_ublox.cpp          	Set Low Power
-00421	0273	SapphireMiniLogger.ino	Too many watchdog reboots!
 00421	0273	taskClockTracking.ino 	Tracking: DS3231 re-sync required (phase target out of range)
 00425	0277	SM_clockSync.cpp      	RANGE_RESYNC: no fresh PPS pair
 00425	0277	SM_clockSync_calibration.cpp	AGE_XFER_MISMATCH: mode= calc=0 stored=0; keeping stored
 00425	0277	SM_miniseed_lib.cpp   	 record time discontinuity: expected RTC 0, got 0 (0 ticks)
-00425	0277	SapphireMiniLogger.ino	Watchdog Alert!
 00425	0277	taskClockCycled.ino   	Cycled: initial jamset required
 00427	0279	SM_ublox.cpp          	Set max search to 0 secs
 00430	0280	SM_miniseed_lib.cpp   	First Sample: 0 at RTCtime 0, unixTime 0, unixTimeOffset 0
 00430	0280	taskClockCycled.ino   	Cycled: lock good, skipping jamset
+00431	0281	SapphireMiniLogger.ino	Too many watchdog reboots!
 00431	0281	taskRecord.ino        	Low Voltage cutoff
+00435	0285	SapphireMiniLogger.ino	Watchdog Alert!
 00437	0287	SM_miniseed_steim.cpp 	w0: 0X00000000
 00441	0289	taskClock.ino         	RTC failed to interrupt! Can't get a jamset lock!
 00445	0293	SM_clockSync_tracking.cpp	tracking: phase=0 rawRate=0 filtRate=0 aging=0 mode=
@@ -313,13 +313,13 @@
 00454	0300	configSetup.cpp       	
 00454	0300	taskClockCycled.ino   	Cycled: settle complete
 00455	0301	SM_fram.cpp           	WRITE crc=00000000 len=0
-00456	0302	SapphireMiniLogger.ino	Watchdog alert: 0x00 0x00
 00457	0303	SM_fram.cpp           	POSTWRITE verify=00000000 header=00000000
 00457	0303	taskClock.ino         	Setting to 0 dumped samples
 00461	0305	SM_fram.cpp           	WRITE full block:
 00461	0305	SM_ublox.cpp          	GNSS not answering: power-cycling the receiver and restarting the UART
 00464	0308	SM_miniseed_lib.cpp   	Dumped: 
 00466	0310	SM_sdcard.cpp         	SD file update time: 0/00/00T00:00:00
+00466	0310	SapphireMiniLogger.ino	Watchdog alert: 0x00 0x00
 00466	0310	taskSample.ino        	Slew 0, Temp 0
 00470	0312	SM_clockSync_calibration.cpp	ClockCal saving defaults (unsupported FRAM version)
 00473	0315	SM_sdcard.cpp         	trying 
@@ -350,13 +350,13 @@
 00506	0326	taskClock.ino         	Jamset check passed: epoch error 0 sec
 00507	0327	SM_miniseed_lib.cpp   	\tCuml 0
 00510	0328	configSetup.cpp       	Loading generic config from SD card
-00511	0329	SapphireMiniLogger.ino	Button Change state to 0
 00511	0329	taskRecord.ino        	SPI timeout flushing MiniSEED file
 00513	0331	Threads.ino           	Wrote headers
 00513	0331	configSetup.cpp       	ATTN: FRAM config ignored, using defaults
 00514	0332	SM_fram.cpp           	FRAM config request too large: 0
 00515	0333	SM_ublox.cpp          	GNSS initial configuration failed after 0 attempts!!
 00515	0333	configSetup.cpp       	Loading previous saved config from FRAM
+00521	0337	SapphireMiniLogger.ino	Button Change state to 0
 00522	0338	SM_config.cpp         	Converted '' to 0
 00527	0343	taskRecord.ino        	Flushed mseed sd: 0 maxSamps of 0 (), reserve used 0 of 0 ms, 0 ms
 00532	0346	configSetup.cpp       	incrSerial step 0 (config has 0)
@@ -416,7 +416,6 @@
 00651	0425	taskClock.ino         	Using clock time rather than GPS for Jamset!
 00654	0428	Sensors.ino           	DLHR no response (try 0/0), waiting 0 s for temp
 00654	0428	taskClock.ino         	Jamset failed: keeping the time from the last good jamset
-00656	0430	SapphireMiniLogger.ino	ATTN: hold the button 5 s to confirm (release early to cancel)
 00660	0432	SM_miniseed_lib.cpp   	Waiting 0
 00661	0433	configSetup.cpp       	Checking file 
 00662	0434	SM_ublox.cpp          	GNSS power off after 0 sec
@@ -425,6 +424,7 @@
 00664	0436	SM_clockSync.cpp      	gnss Reject: Fix 0, ok 0, Pdop: 0, hAcc: 0, onTime: 0 (0 rejected since last line)
 00664	0436	taskRecord.ino        	Recording thread waiting to start
 00666	0438	SM_clockSync_pps.cpp  	processPPS: delta=0 rtc=0 gps=0
+00666	0438	SapphireMiniLogger.ino	ATTN: hold the button 5 s to confirm (release early to cancel)
 00666	0438	Sensors.ino           	DLHR no response; temp stabilization may be needed
 00667	0439	SM_sdcard.cpp         	Preallocating 0 directory entries
 00667	0439	taskRecord.ino        	Startup threadRecording
@@ -442,78 +442,78 @@
 00705	0453	Sensors.ino           	DLHR: elapsed for INT32 sample: 0uS, 0.00 SPS
 00707	0455	SM_config.cpp         	I2C device found at address 00 - 
 00707	0455	Sensors.ino           	DLHR sensor ROM corrupted!  Chip must be replaced!!!
-00710	0456	SapphireMiniLogger.ino	===== ATTN startup menu: press ATTN within 0 s =====
 00712	0458	SM_config.cpp         	Unknown error at address 00
-00712	0458	SapphireMiniLogger.ino	  0 press: ", k, k == 1 ? "  " : "es
 00715	0461	SM_fram.cpp           	FRAM config is 0 of 0 bytes
 00716	0462	configSetup.cpp       	WARNING:  did not parse; kept as 
 00717	0463	SM_miniseed_lib.cpp   	Can't write header for 
 00717	0463	taskRecord.ino        	R
 00720	0464	SM_clockSync_capture.cpp	tick phase: RTC EVCTRL=0x0000 USRRDY2=0
 00720	0464	SM_sdcard.cpp         	Can't sd.begin
+00720	0464	SapphireMiniLogger.ino	===== ATTN startup menu: press ATTN within 0 s =====
 00720	0464	configSetup.cpp       	WARNING:  did not parse and can't be renamed to ; replacing it
 00720	0464	taskRecord.ino        	Recording loop at 0
 00721	0465	SM_clockSync_pps.cpp  	PPS done: GNSS 0 vs gpsPPS 0 epochErr=0 delta=0
 00721	0465	SM_config.cpp         	No I2C devices found\n
 00721	0465	Sensors.ino           	DLHR: elapsed for FLOAT sample: 0.000000Pa, 0uS, 0.00 SPS
 00722	0466	SM_ublox.cpp          	GNSS already unpowered, skipping gnssOff configuration
+00722	0466	SapphireMiniLogger.ino	  0 press: ", k, k == 1 ? "  " : "es
 00723	0467	SM_config.cpp         	    done
 00724	0468	Sensors.ino           	DLHR: Reference: 0.0000
 00724	0468	configSetup.cpp       	Writing template config.jsn
 00725	0469	SM_sdcard.cpp         	SD card file:  unable to open for write
 00726	0470	configSetup.cpp       	Can't open SD JSON config file  for write
-00732	0474	SapphireMiniLogger.ino	ATTN: press 0
 00732	0474	Sensors.ino           	DLHR Header
 00734	0476	Sensors.ino           	DLHR not being recorded!
 00735	0477	SM_sdcard.cpp         	Opening  for write
 00736	0478	taskClock.ino         	powerDown
 00737	0479	SM_sdcard.cpp         	Can't sd.begin
 00741	0481	SM_clockSync_pps.cpp  	
+00742	0482	SapphireMiniLogger.ino	ATTN: press 0
 00743	0483	SM_sdcard.cpp         	Removing old  file
 00744	0484	taskRecord.ino        	Swap file delta 0 ms
 00745	0485	SM_sdcard.cpp         	Can't remote file!! SD card format problem?
 00745	0485	configSetup.cpp       	ATTN:  renamed to 
-00746	0486	Threads.ino           	Voltage(0.00) < gnss.minVoltage (0.00)
 00747	0487	configSetup.cpp       	ATTN: can't rename  to 
 00750	0488	SM_clockSync_pps.cpp  	RTE_: since=0 med=0 err=0 nearest=0 nearest-ref=0 wrapped=0 eRaw=0 corr=0 ph=0 
 00750	0488	taskClock.ino         	GNSS: Shutdown
+00751	0489	Threads.ino           	Voltage(0.00) < gnss.minVoltage (0.00)
 00752	0490	SM_miniseed_lib.cpp   	Write fail at sample 0 of  (0)
 00752	0490	SM_sdcard.cpp         	SD card file:  unable to open for write
-00753	0491	SapphireMiniLogger.ino	ATTN: 0 press -> ", presses, presses == 1 ? "" : "es
 00755	0493	taskClock.ino         	GNSSsetStart
-00756	0494	SapphireMiniLogger.ino	ATTN:  confirmed
 00757	0495	taskClockCycled.ino   	Cycled: obs=0 ph=0 st=0 done=0
 00760	0496	SM_clockSync_pps.cpp  	RTE_SRC: prev window hw=0 rule=0
-00760	0496	SapphireMiniLogger.ino	ATTN:  not confirmed -> normal boot
 00761	0497	SM_clockSync_cycle.cpp	CYC_START: invalidate jam=0 rtcOk=0
 00761	0497	SM_sdcard.cpp         	Opening  for write", fname, truncate ? " (replace)" : "
 00762	0498	SM_config.cpp         	===>SD card size is zero!
 00762	0498	taskClockCycled.ino   	Cycled: gates obs=0 phase=0 corr=0 (minObs=0 phaseTh=0)
 00763	0499	SM_config.cpp         	FRAM size is zero
 00763	0499	SM_sdcard.cpp         	SPI mutex timeout opening 
-00764	0500	Threads.ino           	LVD shutdown (GNSS mode 0): voltage (0.00) < gnss.minVoltage (0.00)
+00763	0499	SapphireMiniLogger.ino	ATTN: 0 press -> ", presses, presses == 1 ? "" : "es
 00765	0501	SM_config.cpp         	Compiled Time is 0:  
 00766	0502	SM_clockSync_pps.cpp  	RTE_STEP: eRaw 0->0 ph 0->0 tNext=0
+00766	0502	SapphireMiniLogger.ino	ATTN:  confirmed
+00767	0503	Threads.ino           	LVD shutdown (GNSS mode 0): voltage (0.00) < gnss.minVoltage (0.00)
 00767	0503	taskClock.ino         	startupDelay
+00770	0504	SapphireMiniLogger.ino	ATTN:  not confirmed -> normal boot
 00771	0505	taskClock.ino         	0 more minutes to GNSS start
 00772	0506	taskClockCycled.ino   	Cycled: CAPTURE progress dt=0 s obs=0 phase=0 stable=0 done=0
 00773	0507	SM_clockSync_cycle.cpp	CYC_START: generation mismatch 0/0
 00773	0507	SM_config.cpp         	clockCal import rejected; table unchanged
 00775	0509	SM_ublox.cpp          	GNSS receiver time cleared (CFG-RST rtc, GNSS-only restart)
-00775	0509	Threads.ino           	LVD shutdown: voltage (0.00) < battery cutoff (0.00)
 00776	0510	SM_sdcard.cpp         	Attempting to open  for read
 00777	0511	SM_clockSync_pps.cpp  	RTE_HW: n=0 eHw=0 eRule=0 eRaw=0 lag=0 rd=0 tk=0 cm=0 cmTk=0 ph=0
 00777	0511	SM_miniseed_lib.cpp   	Corrected  sample count by 0 to 0
 01000	0512	SM_sdcard.cpp         	Can't sd.begin
+01000	0512	Threads.ino           	LVD shutdown: voltage (0.00) < battery cutoff (0.00)
 01003	0515	taskClockCycled.ino   	Cycled: acquire complete reason= obs=0 stable=0 phase=0
 01004	0516	SM_clockSync_capture.cpp	TCC0 enabled: COUNT=0 PER=0 CTRLA=0x00000000 EVCTRL=0x00000000
 01004	0516	SM_clockSync_pps.cpp  	RTE_HW2: n=0 errHw=0 errRule=0 diff=0 rs=0
 01004	0516	SM_config.cpp         	WARNING: clockCal object version 0 ignored (this firmware uses 0); remove it from config.jsn
 01004	0516	SM_sdcard.cpp         	SD card file:  does not exist
 01004	0516	Sensors.ino           	DLHR returns PROM checksum error:  Must be replaced!!
-01004	0516	Threads.ino           	DS3231 Temperature 0
 01006	0518	SM_clockSync_cycle.cpp	CYC_START: age mismatch depQ8=0 curQ8=0
 01007	0519	SM_clockSync_capture.cpp	EVSYS ready: CHSTATUS=0x00000000
+01007	0519	Threads.ino           	DS3231 Temperature 0
 01010	0520	SM_sdcard.cpp         	SD card file:  unable to open for read
 01013	0523	SM_miniseed_lib.cpp   	Corrected  sample count by 0 to 0
 01013	0523	taskClock.ino         	Cycled needs GNSS period>0
@@ -528,67 +528,67 @@
 01027	0535	taskClock.ino         	Something wrong with GNSS module!!
 01033	0539	SM_clockSync.cpp      	AGING_VERIFY: still 0 after retry
 01036	0542	taskClock.ino         	trying to set aging offset to 0
-01037	0543	Threads.ino           	Health: stack free SOH 0 clock 0 samp 0 rec 0 idle 0 words, heap free 0 min 0
 01041	0545	SM_clockSync.cpp      	AGING_FAIL: req=0 cur=0
+01042	0546	Threads.ino           	Health: stack free SOH 0 clock 0 samp 0 rec 0 idle 0 words, heap free 0 min 0
 01043	0547	taskClock.ino         	Aging set count=0" /* q8=0
-01050	0552	Threads.ino           	Aging: target 0 Q8 emit 0
 01051	0553	SM_clockSync_cycle.cpp	CYC_ANCHOR: arrival ph=0 (last 0) rtc=0 (last 0)
-01057	0559	Threads.ino           	RTC drift: 0 ticks in 0 s since jam (0 ppb)
+01053	0555	Threads.ino           	Aging: target 0 Q8 emit 0
 01057	0559	configSetup.cpp       	Too many reboots: clockCal overlay changed between parse and apply
 01061	0561	SM_clockSync_cycle.cpp	CYC_ANCHOR: arrival fallback to single observation ph=0
+01062	0562	Threads.ino           	RTC drift: 0 ticks in 0 s since jam (0 ppb)
 01065	0565	Sensors.ino           	Setup BMP388
-01066	0566	Threads.ino           	32k phase: 0 ns, 0 edges (0 steps), slope 0 ppb over 0 s
+01071	0569	Threads.ino           	32k phase: 0 ns, 0 edges (0 steps), slope 0 ppb over 0 s
 01072	0570	Sensors.ino           	BMP decimation rate must be less than or equal to BMP_T rate
 01073	0571	taskSample.ino        	SMPH alarm 0 0 0 0 0 0 0 0 (RTC count mod 8, 0..7)
-01074	0572	SapphireMiniLogger.ino	
 01074	0572	configSetup.cpp       	--config initialization--
-01075	0573	Threads.ino           	32k line class:  (0 edges in 0 s, 0 ppb)
 01077	0575	taskSample.ino        	SMPH start 0 0 0 0 0 0 0 0
-01101	0577	Threads.ino           	32k edge fixes: 0 (net 0 edges)
+01100	0576	Threads.ino           	32k line class:  (0 edges in 0 s, 0 ppb)
 01102	0578	taskClock.ino         	Clock Setup Complete
 01103	0579	taskSample.ino        	SMPH end   0 0 0 0 0 0 0 0
-01105	0581	Threads.ino           	tick vs GNSS PPS: 0 ns, phase target 0 ns
-01106	0582	SapphireMiniLogger.ino	
-01107	0583	SapphireMiniLogger.ino	
+01104	0580	SapphireMiniLogger.ino	
+01104	0580	Threads.ino           	32k edge fixes: 0 (net 0 edges)
 01107	0583	taskSample.ino        	SMPH lat(start-alarm ticks 0..7,8+) 0 0 0 0 0 0 0 0 0
-01110	0584	SapphireMiniLogger.ino	
-01111	0585	SapphireMiniLogger.ino	
+01110	0584	Threads.ino           	tick vs GNSS PPS: 0 ns, phase target 0 ns
 01112	0586	SM_clockSync_pps.cpp  	LINE_CLASS: class 0 -> 0, edges 0 in 0 s (acc 0 in 0 s, net now 0), bad for 0 s, 0 windows
-01112	0586	SapphireMiniLogger.ino	
-01113	0587	SapphireMiniLogger.ino	
 01113	0587	taskSample.ino        	SMPH pps 0 0 0 0 0 0 0 0 (RTC count mod 8 at PPS ISR)
-01114	0588	SapphireMiniLogger.ino	
 01115	0589	SM_clockSync_cycle.cpp	CYC_RTCERR: arrival err=0 ns  age=0 ms gain=0 ppb  bound=0 ns", (long)re, hv ? "ok" : "none
-01115	0589	SapphireMiniLogger.ino	
 01116	0590	SapphireMiniLogger.ino	
-01116	0590	Threads.ino           	RTC time error: 0 ns (+ = RTC ahead), age 0 ms, gain 0 ppb , bound 0 ns
 01117	0591	SapphireMiniLogger.ino	
+01120	0592	SapphireMiniLogger.ino	
 01121	0593	SM_clockSync_pps.cpp  	LINE_CLASS: EXTRA_EDGES on a patched line: check the 32 kHz pull-up
+01121	0593	SapphireMiniLogger.ino	
+01121	0593	Threads.ino           	RTC time error: 0 ns (+ = RTC ahead), age 0 ms, gain 0 ppb , bound 0 ns
 01122	0594	SapphireMiniLogger.ino	
 01122	0594	taskClock.ino         	GNSS power on for test
+01123	0595	SapphireMiniLogger.ino	
 01124	0596	SM_clockSync_pps.cpp  	LINE_CLASS: FRAM write failed
+01124	0596	SapphireMiniLogger.ino	
 01124	0596	Sensors.ino           	Unknown Sample Rate
-01125	0597	Threads.ino           	RTC bias:  b=0 ppb gFilt=0 ppb", clocksync.rtcBiasIsActive() ? "active" : "off
+01125	0597	SapphireMiniLogger.ino	
 01126	0598	SapphireMiniLogger.ino	
 01127	0599	SapphireMiniLogger.ino	
 01127	0599	Sensors.ino           	Error accessing BMP sensor at 0x00
-01130	0600	SapphireMiniLogger.ino	
-01131	0601	SapphireMiniLogger.ino	
+01130	0600	Threads.ino           	RTC bias:  b=0 ppb gFilt=0 ppb", clocksync.rtcBiasIsActive() ? "active" : "off
 01131	0601	taskClock.ino         	GNSS receiver off for test
 01131	0601	taskSample.ino        	SMPT n=0 avg/max us dlhr 0/0 bmp 0/0 acc 0/0 bat 0/0 ads 0/0
 01132	0602	SM_clockSync.cpp      	HOLD_AGE_FREEZE: targetQ8=0 fixedAge=0
 01132	0602	SapphireMiniLogger.ino	
-01133	0603	SapphireMiniLogger.ino	
-01134	0604	SapphireMiniLogger.ino	
-01135	0605	SapphireMiniLogger.ino	
 01136	0606	SapphireMiniLogger.ino	
 01137	0607	SM_clockSync_cycle.cpp	CYC_ARR_PH: ph=0 T=0 cC depValid=0 tgtQ8=0 depQ8=0
 01137	0607	SapphireMiniLogger.ino	
 01137	0607	Sensors.ino           	BMP oversampling for 0 Hz: pressure code 0, temperature code 0, read every 0 passes
 01137	0607	taskSample.ino        	SMPT2 bus 0/0 ds3231cvt 0/0 pass 0/0
+01140	0608	SapphireMiniLogger.ino	
+01141	0609	SapphireMiniLogger.ino	
 01141	0609	configSetup.cpp       	=====>Final Config<=====
+01142	0610	SapphireMiniLogger.ino	
+01143	0611	SapphireMiniLogger.ino	
+01144	0612	SapphireMiniLogger.ino	
+01145	0613	SapphireMiniLogger.ino	
+01146	0614	SapphireMiniLogger.ino	
 01147	0615	SM_clockSync_cycle.cpp	CYC_ARR: anchor invalid depGen=0 contGen=0 rtc=0
 01147	0615	SM_config.cpp         	WARNING: unsupported clockCalVersion 0
+01147	0615	SapphireMiniLogger.ino	
 01147	0615	Sensors.ino           	BMP: elapsed for INT32 sample: 0 uS, 0.00 SPS
 01150	0616	SM_ublox.cpp          	Accepted message 0000
 01153	0619	SM_config.cpp         	WARNING: clockCal invalid field signature
@@ -612,13 +612,13 @@
 01175	0637	taskSample.ino        	Startup threadSample
 01176	0638	SM_ublox.cpp          	Looking for SecID
 01176	0638	taskSample.ino        	Heap Size: 0
-01177	0639	SapphireMiniLogger.ino	
 01177	0639	configSetup.cpp       	WARNING: clockCal overlay applied but not saved to FRAM; the next boot tries again
-01200	0640	SapphireMiniLogger.ino	===>Running version () 0.0.0
 01201	0641	SM_clockSync.cpp      	FRAC_STEP: tgtQ8=0 acc=0 emit=0 wr=0 n=0
 01202	0642	SM_ublox.cpp          	Security ID found
 01204	0644	SM_clockSync_pps.cpp  	EDGE_FIX: class= +0 edge(s), target +0 counts -> 0 ns, n=0
 01205	0645	taskClockCycled.ino   	Cycled: jamset+cal done, settling
+01207	0647	SapphireMiniLogger.ino	
+01210	0648	SapphireMiniLogger.ino	===>Running version () 0.0.0
 01211	0649	SM_ublox.cpp          	Time Expired!
 01213	0651	SM_config.cpp         	Parsing JSON segment 0
 01215	0653	taskSample.ino        	I2C LOCKUP!
@@ -649,7 +649,6 @@
 01263	0691	SM_config.cpp         	defaultConfig: 0 bytes
 01264	0692	SM_clockSync_pps.cpp  	PHASE_TARGET: 0 counts = 0 ns (tick phase tpD=0 ns) n=0
 01264	0692	configSetup.cpp       	SETUP_STACK gap/depth: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0 painted 0
-01266	0694	SapphireMiniLogger.ino	unable to open  for write
 01266	0694	taskSample.ino        	loopCount reboot!
 01270	0696	configSetup.cpp       	SETUP_HEAP growth: 0 0 0 0 0 0 0 0
 01271	0697	SM_config.cpp         	Attempting hardware scan
@@ -660,6 +659,7 @@
 01275	0701	taskClock.ino         	Sync: switching to continuous PPS processing
 01275	0701	taskSample.ino        	Call with nsamples==0
 01276	0702	SM_clockSync.cpp      	FRAC_SUSP: tgtQ8=0 emit=0 acc=0
+01276	0702	SapphireMiniLogger.ino	unable to open  for write
 01277	0703	SM_clockSync_cycle.cpp	CYC_OFF_FILT: raw=0 filt=0
 01300	0704	SM_config.cpp         	Return from hardware scan
 01300	0704	SM_ublox.cpp          	GNSS contiguous fix
@@ -668,77 +668,77 @@
 01303	0707	SM_clockSync_cycle.cpp	CYC_ARR: depPh=0 arrPh=0 dt=0
 01303	0707	SM_ublox.cpp          	GNSS time is NOT contiguous: 0 vs 0
 01304	0708	taskSample.ino        	Missed 0 samples
-01306	0710	SapphireMiniLogger.ino	Old Errors
 01306	0710	taskSample.ino        	Missed 0 samples
 01307	0711	SM_clockSync.cpp      	HOLD_AGE_RESUME
 01307	0711	SM_clockSync_cycle.cpp	CYC_ARR: off=0 depQ8=0
 01311	0713	SM_config.cpp         	Parsing input stream
 01311	0713	Sensors.ino           	Setup the accelerometer
 01312	0714	SM_ublox.cpp          	GNSS fix rejected: tAcc=0 ns flags=0x00 sv=0 total=0
-01312	0714	SapphireMiniLogger.ino	No Errors in history
 01312	0714	Sensors.ino           	Probing for address
 01314	0716	Sensors.ino           	No acceleromter found
 01316	0718	SM_clockSync_pps.cpp  	TICK_RAW  : cc=0 c2=0 age=0 dG=0 frac=0 d=0
+01316	0718	SapphireMiniLogger.ino	Old Errors
 01317	0719	SM_clockSync.cpp      	FRAC_RESUME: tgtQ8=0 acc=0
 01317	0719	Sensors.ino           	Detected a LIS2DH12 accelerometer
+01322	0722	SapphireMiniLogger.ino	No Errors in history
 01324	0724	SM_ublox.cpp          	3D Lock, but no time fix: valid=0x00 (need 0x07), 0 PVT rejected
 01324	0724	Sensors.ino           	Detected a LIS2HH12 accelerometer
-01330	0728	SapphireMiniLogger.ino	I2C pre-clear: SDA=0 SCL=0
 01331	0729	Sensors.ino           	Detected a IM42351 accelerometer
 01332	0730	SM_clockSync_cycle.cpp	CYC_ARR: first-cycle anchor capture ph=0 rtc=0
-01332	0730	SapphireMiniLogger.ino	I2C Status:
-01333	0731	SapphireMiniLogger.ino	
 01334	0732	Sensors.ino           	Unknown accelerometer
-01335	0733	SapphireMiniLogger.ino	I2C post-clear: rc=0 SDA=0 SCL=0
 01336	0734	SM_ublox.cpp          	No 3D Lock, Fix type: 0 (0 PVT without a 3D fix)
-01336	0734	SapphireMiniLogger.ino	Can't reset I2C bus!!
 01340	0736	SM_clockSync_pps.cpp  	F32K: n=0 tccGnss=0 ppb tccDs=0 ppb rtc=0 ppb (0 ticks) age=0 T10=0
-01340	0736	SapphireMiniLogger.ino	Scan Complete
+01340	0736	SapphireMiniLogger.ino	I2C pre-clear: SDA=0 SCL=0
+01342	0738	SapphireMiniLogger.ino	I2C Status:
 01342	0738	taskSample.ino        	Sample Overrun! 0 @ 0(RTCsampleCount)
+01343	0739	SapphireMiniLogger.ino	
 01345	0741	SM_clockSync_pps.cpp  	TICK_PH: gnss N=0 ph=0 ns slope=0 ppb steps=0 edges=0 inv=0 | 
+01345	0741	SapphireMiniLogger.ino	I2C post-clear: rc=0 SDA=0 SCL=0
+01346	0742	SapphireMiniLogger.ino	Can't reset I2C bus!!
 01346	0742	taskSample.ino        	Sample Overrun Recovery! 0 @ 0(RTCsampleCount)
+01350	0744	SapphireMiniLogger.ino	Scan Complete
 01351	0745	SM_ublox.cpp          	Restart Message!
 01352	0746	taskClock.ino         	Start GNSS Calibration Run
 01353	0747	taskSample.ino        	Sample Overrun! 0 @ 0(RTCsampleCount)
 01355	0749	Sensors.ino           	Setting up IIM42351 external clock
-01357	0751	SapphireMiniLogger.ino	RTC Clock init for sleep until
 01360	0752	taskClockCycled.ino   	Frequency survey: starting 0 cycles
 01363	0755	SM_ublox.cpp          	GNSS silent for 60 s (0)
 01363	0755	taskClock.ino         	Begin Clocksync Thread
 01367	0759	SM_clockSync_pps.cpp  	processPPS: GNSS quality not OK
+01367	0759	SapphireMiniLogger.ino	RTC Clock init for sleep until
 01371	0761	SM_clockSync_pps.cpp  	processPPS: stale gnss=0 pps=0
 01371	0761	taskClock.ino         	Startup threadClocksync
-01372	0762	SapphireMiniLogger.ino	Begin GNSS
-01374	0764	SapphireMiniLogger.ino	GNSS: Can't Begin
-01375	0765	SapphireMiniLogger.ino	Something wrong with GNSS module!!
 01377	0767	SM_ublox.cpp          	GNSS lock completed 0 of 0 tAcc=0 ns sv=0 rej=0
+01402	0770	SapphireMiniLogger.ino	Begin GNSS
 01402	0770	taskClock.ino         	Ending ClockSync Thread
+01404	0772	SapphireMiniLogger.ino	GNSS: Can't Begin
 01404	0772	Sensors.ino           	Turning on 32768 Hz IIM42351 external clocking
+01405	0773	SapphireMiniLogger.ino	Something wrong with GNSS module!!
 01406	0774	Sensors.ino           	Setting up for IM42351
 01410	0776	Sensors.ino           	IM42351 initialized
-01412	0778	SapphireMiniLogger.ino	RTC Clock initialized
 01412	0778	Sensors.ino           	IM42351 did NOT initialize
 01415	0781	Sensors.ino           	IM42351 Setting basic configuration
 01417	0783	Sensors.ino           	IIM42351 set basic config returned 0
 01420	0784	Sensors.ino           	IM42351 Starting test acqusition
-01421	0785	SapphireMiniLogger.ino	Starting Watchdog Timer...
+01422	0786	SapphireMiniLogger.ino	RTC Clock initialized
 01424	0788	Sensors.ino           	IM42351 sample 0: 0 0.0
 01426	0790	taskClock.ino         	ATTN check: GNSS on
-01427	0791	SapphireMiniLogger.ino	Not using watchdog!
 01430	0792	SM_clockSync_cycle.cpp	CYC_COR_CMD: ph=0 st=0/0
 01430	0792	Sensors.ino           	IM42351 missed sample
+01431	0793	SapphireMiniLogger.ino	Starting Watchdog Timer...
 01432	0794	SM_clockSync_cycle.cpp	CYC_COR_CMD: ageCur=0 perm=0 
-01432	0794	SapphireMiniLogger.ino	Not using Watchdog!
 01434	0796	Sensors.ino           	IM42351 check buffer interrupt
+01437	0799	SapphireMiniLogger.ino	Not using watchdog!
 01440	0800	SM_clockSync_cycle.cpp	CYC_COR_CMD: settled ph=0 st=0/0
 01441	0801	SM_clockSync_cycle.cpp	CYC_COR_CMD: ageCur=0 perm=0
+01442	0802	SapphireMiniLogger.ino	Not using Watchdog!
 01447	0807	SM_clockSync_pps.cpp  	PHASE_TARGET: window ended, finished from 0 pair(s): 0 ns
 01450	0808	SM_clockSync_cycle.cpp	CYC_COR: ph=0 st=0 done=0 perm=0 temp=0
 01453	0811	Sensors.ino           	Buffer interrrupt at 0 samples
 01454	0812	Sensors.ino           	DRDY PIN is 0
 01455	0813	SM_ublox.cpp          	Send 0
-01457	0815	SapphireMiniLogger.ino	LOW BATTERY: 0.00 V below fresh level 0.00 V for 
 01463	0819	SM_config.cpp         	loadFromJson Loading JSON from Stream
+01467	0823	SapphireMiniLogger.ino	LOW BATTERY: 0.00 V below fresh level 0.00 V for 
 01471	0825	taskClock.ino         	Clock Sync: idle (ATTN hold: time-base check)
 01472	0826	SM_config.cpp         	JSON parse usage=0 capacity=0 overflowed=0
 01476	0830	SM_config.cpp         	\n\n===============================>deserializeJson() failed: 
@@ -760,25 +760,25 @@
 01561	0881	Sensors.ino           	Error accessing LIS2DH12
 01564	0884	SM_ublox.cpp          	Read 0
 01565	0885	Sensors.ino           	LIS2DH12: Current rate (0-9): 0, scale (0-3): 0, mode(0-2)
-01565	0885	Threads.ino           	LOG overflow on rtcbias record
-01571	0889	Threads.ino           	RTCB_DEP n=0 act=0 why=0 cls=0 toff=0 err=0 dErr=0 g=0 gs=0 N=0 amb=0/0
-01576	0894	Threads.ino           	RTCB_CTL n=0 gf=0 et=0 b=0 bq8=0 P=0 app=0 cl=0 rte=0 bd=0/0
-01577	0895	SapphireMiniLogger.ino	Initialized mseed channels
-01602	0898	SapphireMiniLogger.ino	Low Power Mode starts after 0 minutes (sample 0)
-01603	0899	Threads.ino           	RTCB_RR n=0 tries=0 start=0 pin=0 ph8=0 pass=0/0 lag=0 wake=0 wait=0 wr=0
+01570	0888	Threads.ino           	LOG overflow on rtcbias record
+01574	0892	Threads.ino           	RTCB_DEP n=0 act=0 why=0 cls=0 toff=0 err=0 dErr=0 g=0 gs=0 N=0 amb=0/0
+01601	0897	Threads.ino           	RTCB_CTL n=0 gf=0 et=0 b=0 bq8=0 P=0 app=0 cl=0 rte=0 bd=0/0
 01606	0902	SM_ublox.cpp          	Wrong classID/msgID
-01610	0904	SapphireMiniLogger.ino	Failed to create SPI bus mutex
-01611	0905	Threads.ino           	RTCB_ARR n=0 v=0 ph=0 exp=0 res=0 jam=0 act=0 tgt=0>0 off=0 offL=0
-01612	0906	SapphireMiniLogger.ino	All static setup complete
+01606	0902	Threads.ino           	RTCB_RR n=0 tries=0 start=0 pin=0 ph8=0 pass=0/0 lag=0 wake=0 wait=0 wr=0
+01607	0903	SapphireMiniLogger.ino	Initialized mseed channels
+01612	0906	SapphireMiniLogger.ino	Low Power Mode starts after 0 minutes (sample 0)
 01614	0908	SM_ublox.cpp          	Waiting on ack: 0/0
+01614	0908	Threads.ino           	RTCB_ARR n=0 v=0 ph=0 exp=0 res=0 jam=0 act=0 tgt=0>0 off=0 offL=0
 01615	0909	Sensors.ino           	Accelerometer: no data ready within 100 ms
 01616	0910	SM_clockSync_pps.cpp  	LINE_CLASS: no stored class
-01616	0910	Threads.ino           	RTCB_AGE n=0 lagMs=0 regDep=0 regArr=0 writes=0 lastWrMs=0
+01620	0912	SapphireMiniLogger.ino	Failed to create SPI bus mutex
+01621	0913	Threads.ino           	RTCB_AGE n=0 lagMs=0 regDep=0 regArr=0 writes=0 lastWrMs=0
+01622	0914	SapphireMiniLogger.ino	All static setup complete
 01624	0916	Sensors.ino           	Accelerometer: elapsed for ACC INT32 100 samples: 0uS, 0.00 SPS
-01624	0916	Threads.ino           	RTCB_SLIP n=0 rej=0 acc=0
 01625	0917	SM_clockSync_pps.cpp  	LINE_CLASS: stored class  (0 edges in 0 s)
-01631	0921	Threads.ino           	RTCB_EVENT n=0  why=0 b=0 ppb err=0 ns
+01627	0919	Threads.ino           	RTCB_SLIP n=0 rej=0 acc=0
 01632	0922	Sensors.ino           	Accelerometer: no data ready within 100 ms
+01634	0924	Threads.ino           	RTCB_EVENT n=0  why=0 b=0 ppb err=0 ns
 01635	0925	SM_ublox.cpp          	Sending [0X00,0X00] 0 bytes
 01640	0928	SM_clockSync_pps.cpp  	LINE_CLASS: stored class erased
 01641	0929	Sensors.ino           	Accelerometer: elapsed for ACC FLOAT 100 samples: 0uS, 0.00 SPS
@@ -786,19 +786,21 @@
 01664	0948	Sensors.ino           	Unknown accelerometer
 01674	0956	Sensors.ino           	No acceleromter found
 01726	0982	Sensors.ino           	
-01730	0984	Threads.ino           	Low Power in 0:0:0
-01733	0987	Threads.ino           	Low Power in 0:0 
-01736	0990	Threads.ino           	Low Power in 0 seconds
+01733	0987	Threads.ino           	Low Power in 0:0:0
+01736	0990	Threads.ino           	Low Power in 0:0 
+01741	0993	Threads.ino           	Low Power in 0 seconds
 01742	0994	Sensors.ino           	Unknown accelerometer: 0x0
-01754	1004	Threads.ino           	Thread SOH started
-01760	1008	Threads.ino           	Thread SOH main loop
+01766	1014	Threads.ino           	LOW_POWER: deferred, console connected
+01770	1016	Threads.ino           	LOW_POWER: console gone, low power within 0 s
 01777	1023	SM_config.cpp         	WARNING: sdcard.syncTime_min 0 not allowed, kept 0
 02003	1027	SM_config.cpp         	WARNING: sdcard.filePeriod_min 0 not allowed, kept 0
+02003	1027	Threads.ino           	Thread SOH started
+02007	1031	Threads.ino           	Thread SOH main loop
 02047	1063	SM_config.cpp         	***WARNING*** Channel 5 must be OFF if running diagnostics
 02063	1075	SM_config.cpp         	No Match! (not a string)
-02063	1075	Threads.ino           	RTC_WRAP: wraps=0 count=0 unix=0 offset=0
 02071	1081	SM_config.cpp         	Converted '' to 0
 02075	1085	SM_config.cpp         	No Match! ''
+02112	1098	Threads.ino           	RTC_WRAP: wraps=0 count=0 unix=0 offset=0
 02312	1226	SM_config.cpp         	JSON document overflowed during build: usage=0 capacity=0
 02336	1246	SM_config.cpp         	Failed to build JSON section 0
 02345	1253	SM_config.cpp         	Failed to stream ClockCal JSON
